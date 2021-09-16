@@ -2,13 +2,13 @@
 
 [INTELLISENSE](Intellisense)
 
-[COMMANDS](commands)
-
-- [Page 2](Page-2)
+[COMMANDS](Commands)
 
 [APEX FORMATTER](Apex-Formatter)
 
 [OUTLINE VIEW](Outline-View)
+
+[SETTINGS](Settings
 
 [SNIPPETS](Snippets)
 
