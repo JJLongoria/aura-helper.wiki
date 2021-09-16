@@ -1,3 +1,3 @@
-[HOME](Home)
+[HOME](wiki/Home)
 
-[Page 2](Page2)
+[Page 2](wiki/Page2)
