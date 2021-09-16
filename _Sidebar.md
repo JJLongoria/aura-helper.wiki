@@ -8,7 +8,7 @@
 
 [OUTLINE VIEW](Outline-View)
 
-[SETTINGS](Settings
+[SETTINGS](Settings)
 
 [SNIPPETS](Snippets)
 
