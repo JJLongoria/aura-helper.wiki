@@ -1,1 +1,1 @@
-sidebar
+[HOME](#home)
