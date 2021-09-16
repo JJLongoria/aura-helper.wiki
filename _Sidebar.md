@@ -1,3 +1,3 @@
-[HOME](https://github.com/JJLongoria/aura-helper/wiki/home)
+[HOME](Home)
 
-[Page 2](https://github.com/JJLongoria/aura-helper/wiki/page2)
+[Page 2](Page 2)
