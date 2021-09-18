@@ -1,19 +1,19 @@
-[HOME](Home)
+[**HOME**](Home)
 
-[FEATURES](Features)
+[**FEATURES**](Features)
 
-[COMMANDS](Commands)
+[**COMMANDS**](Commands)
 
-[INTELLISENSE](Intellisense)
+[**INTELLISENSE**](Intellisense)
 
-[APEX FORMATTER](Apex-Formatter)
+[**APEX FORMATTER**](Apex-Formatter)
 
-[OUTLINE VIEW](Outline-View)
+[**OUTLINE VIEW**](Outline-View)
 
-[SETTINGS](Settings)
+[**SETTINGS**](Settings)
 
-[SNIPPETS](Snippets)
+[**SNIPPETS**](Snippets)
 
-[AURA HELPER CLI](Aura-Helper-CLI)
+[**AURA HELPER CLI**](Aura-Helper-CLI)
 
-[AURA HELPER FRAMEWORK](Aura-Helper-Framework)
+[**AURA HELPER FRAMEWORK**](Aura-Helper-Framework)
