@@ -1,8 +1,10 @@
 [HOME](Home)
 
-[INTELLISENSE](Intellisense)
+[FEATURES](Features)
 
 [COMMANDS](Commands)
+
+[INTELLISENSE](Intellisense)
 
 [APEX FORMATTER](Apex-Formatter)
 
