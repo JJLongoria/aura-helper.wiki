@@ -1,4 +1,4 @@
-# **Aura Helper**
+# [**Aura Helper Home**](#home)
 
 Welcome to Aura Helper wiki!. This is the Aura Helper's official documentation site and where you can find all about the extension. 
 
