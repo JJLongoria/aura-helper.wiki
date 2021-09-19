@@ -10,6 +10,14 @@
 
 [**OUTLINE VIEW**](Outline-View)
 
+[**SALESFORCE PERMISSIONS**](Permissions)
+
+[**METADATA TOOLS**](Metadata)
+
+[**WORKING WITH GIT**](Git)
+
+[**DOCUMENTING PROJECT**](Documentation)
+
 [**SETTINGS**](Settings)
 
 [**SNIPPETS**](Snippets)
