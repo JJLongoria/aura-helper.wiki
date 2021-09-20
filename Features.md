@@ -236,7 +236,7 @@ Also you can choose to **Retrieve** data only from your **Local Project** to get
 <br/>
 
 # [**Salesforce Permissions**](#salesforce-permissions)
-Working with Salesforce permissions from VSCode its a risky task. To recude de errors and make easy edit permissions from VSCode (without dependency from Salesforce) Aura Helper provide two util tools.
+Working with Salesforce permissions from VSCode its a risky task. To reduce de errors and make easy edit permissions from VSCode (without dependency from Salesforce) Aura Helper provide two util tools.
 
 
 ## [**Permission Editor**](#permission-editor)
@@ -253,30 +253,48 @@ If the Permission Editor tool allow to the user to edit the permissions files, t
 
 To use this tool you can choose one file from the File Explorer and press `right click` to open contextual menu, an select **AuraHelper: Modify Permissions** and Aura Helper will show to you all available permissions Types (Profiles, Permissions Sets...) and allow the user to edit the permissions on all selected files.
 
+Like the Permission Editor, the Modify Permissions tool has the same behaviour of Salesfoce with validations and controlled fields. For example, if you choose ModifyAll permission to one object, Aura Helper will select Automatically the Read, Create, Edit and ViewAll Permissions like Salesfoce (works equals if you unselect permissions)
+
 ---
 <br/>
 <br/>
 
 # [**Version Control**](#version-control)
+Aura Helper are specially designed to work with GIT and DevOps workflows and has powerfull tools to this porpouses.
+
 
 ## [**Packages from GIT**](#packages-from-git)
 
+The **Package Generator** tool can connect with git an analize differences to find all created, edited and delete Metadata files (and types). When run the package generator, select GIT option to allow to the user to choose two **branches, commits or tags** to get the code differences and create the Package XML and Destructive Files according the detected changes. With this option, refactor code are really easy to deploy and can maintenance better your App versions.
+
 ## [**Merge Packages Files**](#merge-packages-files)
 
+Other importan feature from **Package Generator** tool, is the ability to **merge several package and destructive files** (all that you need) into **one file by type**. For example, you can choose three Package XML Files, five Destructive before deploy and two Destructive after deploy, and Aura Helper will be merge all files into only one Package XML with data Package XML files data, and the same with before and after destuctive files.
+
+Also, you can **merge all files into only one file**. For example, you can select the same files of the las example, but merge all files into only one Package XML File with the content of all files (incluid destructives) or can merge all files into one Destructive XML before or after deploy.
 
 ---
 <br/>
 <br/>
 
 # [**Outline View**](#outline-view)
+Aura Helper implements features to the VSCode Output Panel to analize the structure of to many files. Aura Helper provide outline information to Apex Code (Classes and Triggers), Aura Components (Components, Events and Applications), JavaScript Aura Files (Controller.jd and Helper.js) and all XML Metadata files from any Metadata Type.
 
 ## [**Apex Code Outline**](#apex-code-outline)
 
+The **Apex Outline** provide information about any Apex Code file, like *Classes*, *Interfaces*, *Triggers*... You can view all Apex Nodes in a tree view to analize better any Apex file. Aura Helper will be show all fields, constants, methods, method parameters, method variables and to much information for any Apex File. Yo can click on any node to go to it on the file. **Provide more and better** information than the Salesforce Outline View.
+
 ## [**Aura Componets Outline**](#aura-components-outline)
+
+The **Aura Outline** provide information about any Aura Component, Application or Event. You can show all Aura Attributes, Registered events, dependencies... and much more from any Aura file. You can click on any node to go to it on the file.
 
 ## [**Aura JavaScript Outline**](#aura-javascript-outline)
 
+The **Aura JavaScript Outline** provide information the Controller and Helper JavaScript files. You can see al declared method on the files and click on any method to go to it on the file.
+
 ## [**Metadata XML Files**](#metadata-xml-files)
+
+The **Metadata XML Outline** provide information of any XML Metadata file. You can select any XML File to view the file structure, tags, values and more. You can click on any XML Element to go to it on the file.
 
 
 ---
@@ -284,9 +302,23 @@ To use this tool you can choose one file from the File Explorer and press `right
 <br/>
 
 # [**Documentation**](#documentation)
+To Help to the users with the boring documentation tasks, Aura Helper provide helpfull tools to create documentation faster and with a few clicks.
 
 ## [**Apex Comments**](#apex-comments)
+Aura Helper provide the **best Apex Comments** system because you can define your own comment template to create comments automatically based on the template. You can addapt the template to the preferred format to create the comments only with write `/**` and Aura Helper will be create the entire comment with the selected information based on the created template.
+
+The Apex Comment Template system is a really powerfull system because allow to the users to create their own custom tags with to many datasources to create the comments and replace the tags with the selected data. For example, you can define your oun @author tag with named @creator, and select Salesforce username as datasource to replace the @creator tag template automatically with the specified data. Work like javadoc, but allow to the users to customize the comments.
 
 ## [**Apex Documentation**](#apex-documentation)
 
+If you write all your **Apex Comments** following the **defined template**, Aura Helper can extract all  information from the comments and tags to create a Navigable HTML documentation with the Apex Classes data and the comment information. 
+
+The documentation will be generated with all classes, and will be grouped into Apex Classes, Test Classes, Interfaces, Enums, Scheduled Classes, Rest Classes, Batch Classes and Queueable Classes to a better organization.
+
+To create the Apex Documentation, only need to run the comment **AuraHelper: Create Project Documentation**.
+
 ## [**Aura Documentation**](#aura-documentation)
+
+Like with Apex Documentation, Aura Helper can create the **Aura Documentation file** for any component with a few clicks based on a user defined template. If you comment the Controller and Helper files with the Standard Javascript comment schema, Aura Helper can extract the data to include it into the Aura Documentation.
+
+To create the Aura Documentation only need to run the command **AuraHelper: Generate Aura Documentation** with the Aura doc file active, or can select the file and `rigth click` to open contextual menu and select **AuraHelper: Generate Aura Documentation**. When you execute the command **Aura Helper: Create Aura File** and choose Aura Documentation file, Aura Helper will create the file with the documentation generated.
