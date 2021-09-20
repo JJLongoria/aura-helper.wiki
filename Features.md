@@ -56,6 +56,8 @@ Aura Helper can provide to many IntelliSense options to support Apex Coding. Lik
 
   - List all **class members**, **methods** or **fields** from any **variable** or **method** of any type including System Classes and Namespaces (Without deep limit). Example: You can do `MyClass.method1().otherMethod().stringMethod()...` or `variable.otherVariable.method().otherMethod()...`And in every step, you can show all available options.
 
+  - Implements Automatically all extended methods or implement interfaces with two simple commands: **AuraHelper: Implement Extended Methods** and **AuraHelper: Implement Interfaces**. When run this commands, Aura Helper will be parse the file to extract implements information and automatically put the missing methods from parents.
+
   - Provide **SOQL IntelliSense** options to complete projection query fields (including Lookup fields) and support to list and show to pick all fields from Lookup relationships (without deep limit). Only need detect the `SELECT` and `FROM` clauses to provide completions. *Also work String queries.* Only need to press `Ctrl + Space` into a query.
 
   - List all available **Custom Labels** into your project (need to download to the local project). Write `label.` to show all available labels.
