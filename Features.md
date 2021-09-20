@@ -37,11 +37,14 @@ All Aura Helper features can be grouped in IntelliSense, Code Format, Metadata f
     - [**Aura Documentation**](#aura-documentation)
 
 ---
+<br/>
+<br/>
 
-## [**IntelliSense**](#intellisense)
+# [**IntelliSense**](#intellisense)
 Aura Helper has to many [**IntelliSense**](#intellisense) features to *suggest and autocomplete code*. Aura Helper support and provide [**IntelliSense**](#intellisense) to [**Apex Code**](#aura-code-intellisense) (Classes and Triggers), [**Aura Components**](#aura-components-intellisense) (Componetns, Apps and Events) and [**Aura JavaScript**](#aura-javascript-intellisense) files (Controller.js and Helper.js). Like all IntelliSense options, press `Ctrl + Space` to show all code suggestions. Probably, Aura Helper provide the **most complete IntelliSense** suggestion for Salesforce on VSCode.
 
-### [**Apex Code IntelliSense**](#aura-code-intellisense)
+
+## [**Apex Code IntelliSense**](#aura-code-intellisense)
 
 Aura Helper can provide to many IntelliSense options to support Apex Coding. Like Salesforce with Apex code, **Apex IntelliSense ignore letter case** to show recomendations. For example, Label. or label. or LaBeL. will be the same and provide the same result.
 
@@ -66,8 +69,10 @@ Aura Helper can provide to many IntelliSense options to support Apex Coding. Lik
   - List all available **Record Types from a SObject** (Name and DeveloperName) and can *replace it to the String value* Example: `Account.yourRecordTypeName` will be transform to `'yourRecordTypeName'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
 
   - List all **picklist values from a SObject field** to *replace it with the picklist value* Example: `Account.picklistField__c.picklistValue` will be transform to `'picklistValue'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
+  
+<br/>
 
-### [**Aura Components IntelliSense**](#aura-components-intellisense)
+## [**Aura Components IntelliSense**](#aura-components-intellisense)
 To work with Aura components (Components, Apps and Events), Aura Helper provide to many Intellisense options:
 
   - List all your **Aura Components, Events and Apps**. Only need to write `c:` and press `Ctrl + Space` to show and select any Component. Aura Helper can detect automatically if stast with \< or end with \> to complete it automatically. Example: If you write `c:` and select one component, Aura Helper will be write `<c:myComponent >`, but if you write `<c:`, Aura Helper will be write `<c:myComponent >` and the same in any case.
@@ -98,7 +103,9 @@ To work with Aura components (Components, Apps and Events), Aura Helper provide 
   
   - **Hundreds of Snippets** (with variants) to create *System components* quickly. Has several prefix to active the snippets, depending of the Component Namespace, use `ltn.` to show all Ligtning Namespace components, `aura.` to show all Aura Namespace components... Also has SLDS components snippets with `slds.` activation. Show [**Snippets**](Snippets) page to learn more about it and show all available snippets.
 
-### [**Aura JavaScript IntelliSense**](#aura-javascript-intellisense)
+<br/>
+
+## [**Aura JavaScript IntelliSense**](#aura-javascript-intellisense)
 
   - List **All component Aura Attributes**, incluiding *inherited attributes from parent components*. Only need to write `v.` to show all. If you select one attribute, Aura Helper can detect if is called from String to complete with quottes symbol('). For example. If you write `v.` and select one attribute Aura Helper will be write `v.yourAttribute` or `'v.yourAttribute'`.
    
@@ -127,64 +134,148 @@ To work with Aura components (Components, Apps and Events), Aura Helper provide 
   - **Some utils Snippets** (with variants) to create JavaScript unit codes easy. Only need to write `js.` to show all snippets.
 
 ----
-## [**Code Format**](#code-format)
 
-### [**Apex Code Formatter**](#apex-code-formatter)
+<br/>
+<br/>
 
-### [**Compress XML Files**](#compress-xml-files)
+# [**Code Format**](#code-format)
+Aura Helper can format your code from all Apex Code files (classes and triggers) or any XML Metadata file.
+
+
+## [**Apex Code Formatter**](#apex-code-formatter)
+
+Aura Helper implements the first exclusive Apex Formatter for VSCode. Only need press `Alt + Shift + F` to format your files. Also can active **Format on Save** from VSCode options to format your Apex code when save files.
+
+To addapt your formatting style as you like or need, Aura Helper has to many conficuration options on Extension Settings to change the format style. You can find all Apex format settings on Aura Helper extension preferences (**Aura Helper > Apex Format**).
+
+<br/>
+
+## [**Compress XML Files**](#compress-xml-files)
+
+To help developers to work with Git and reduce merge errors among other things, Aura Helper has two commands to change the XML file format to compress and minify the content with readable humans format and better to handle Git changes and conflicts.
+
+Aura Helper granted always the same order of all XML elements on any file to identify changes better and has an options to select the order  of the XML elements on files. Go to **Aura Helper > Metadata > Xml Sort Order** on extension settings to choose the XML Sort order.
+
+You can compress all XML Files from project or from a folder with **AuraHelper: Compress ALL XML Files** commands or compress a single file with **AuraHelper: Compress XML File**. Aura Helper support to compress XML files from other operations to compress affected files.
+
+---
+<br/>
+<br/>
+
+# [**Metadata Files**](#metadata-files)
+To work with all XML Metadata files (among other files), Aura Helper implements to many commands, options and features to work with files, minimize errors and maintance your project consistency and integrity.
+
+
+## [**Repair Dependencies**](#repair-dependencies)
+To maintenance your local *project integrity and cosistency*, specialy if you work with git as code master to deploy between environments the **Repair Dependencies** tool will be helpfull. 
+
+You can **repair all dependecies** errors automatically or only **check to find errors** and repair it manually (if you want). Aura Helper support to check and repair Dependencies errors with Metadata types for all XML Files, from CustomApplications to Worflow files...
+
+To use this feature only need to execut the command **AuraHelper: Repair Project Dependencies**
+
+When you run the command, Aura Helper will show to you all supported types (included in your local project) to allow to you to choose the Metadata Types to repair (To a better code maintance). Also you can use an `.ahignore.json` file to ignore some Metadata Types from repair operations.
+
+<br/>
+
+## [**Ignore Metadata**](#ignore-metadata)
+Like Repair dependencies tool, the **Ignore Metadata** command has the same porpouse, maintenance your local *project integrity and cosistency* to deploy it with less errors, specially if work with git.
+
+With this feature, you can *ignore* (even remove) all *Metadata files* or *Metadata included in files* (like some custom labels or workflow rules for example) **to avoid to deploy it between environments**.
+
+This tool wil be **helpfull** in some cases, like *Custom Labels* with different values between orgs (like ids) or to remove some *User Permissions* from Profiles or Permissions sets to avoid change it on the target org amont other use cases.
+
+To ignore metadata, you need an `.ahignore.json` file to use it with the commands. You can has a single `.ahignore.json` file into your root project, like `.gitignore` to use it automatically, or can has several `.ahignore.json` files, with different names and locations and choose the preferred file when run the command to make the tool more flexible.
+
+<br/>
+
+## [**Package Generator**](#package-generator-metadata)
+
+Aura Helper has a *really powerfull* **Package Generator tool** to allow to the users to create *Package XML* Files (and *Destructive Changes* files) from several sources to retrieve, deploy or other porpouses. 
+
+You can show all available Metadata types in your **Local Project** or from your **Auth Org** (including all namespaces data) to choose Metadata Types and elements manually to create the package files.This will be helpfull to retrieve only one or several SObject Fields or Validations rules amon others, because Salesforce Org Browser can't do it.
+
+Other important feature from Package Generator is the **GIT option** as datasource. This option allow to the user to choose two **branches, commits or tags** to get the code differences and create the Package XML and Destructive Files according the detected changes. With this option, refactor code are really easy to deploy and can maintenance better your App versions.
+
+Finally, Package Generator can **merge several package or destructive** files into one file by type or merge all files into one single file (to deploy, retrieve or delete data).
+
+<br/>
+
+## [**Custom Labels Editor**](#custom-labels-editor)
+
+To work better with **Custom Labels from VSCode** and reduce the Salesforce dependency to develop, Aura Helper provide a **Graphic Interafce** to edit the Custom Labels Metadata file (must have downloaded into your project) without errors.
+
+You can *create*, *edit*, *delete* and *deploy* to the Auth Org any Custom Label stored into the file. Aura Helper will be validate any Custom Label field to avoid to put wrong values.
+
+To work with the Custom Labels Editor, go to the Custom Labels file and `rigth click` on it to choose **AuraHelper: Custom Labels Editor** option on contextual menu, or execute the command **AuraHelper: Custom Labels Editor** directly from the Command Palette.
+
+## [**Create Aura files**](#create-aura-files)
+
+To simplify work with Aura Components, Aura Helper can create **any Aura Component file** easy with one command. Only need to go to the Aura Component folder a press `right click` to view the contextual menu, and choose the **AuraHelper: Create Aura File** option. Aura Helper will analize the component folder to check for missing files and show the users the available files to create.
+
+All files will be created with a simple default template except the **Aura Documentation File**, this file will be created automatically with the content of the documentation based on the user defined template. See [**Aura Documentation**](#aura-documentation) section to learn more about Aura Documentation features from Aura Helper.
+
+## [**Compare Metadata**](#compare-metadata)
+
+Like other tools, the **Metadata Comparator** tool are designed to maintenance the local project consistency and help to the users to maintenance the itegrity between environments.
+
+With this feature, you can compare your **Local project with the Auth Rrg** to detect the Metadata Types that exists on the Auth Org but not exists on your local project. Also can **compare two Orgs** to get the Metadata Types that exists and not between two orgs.
+
+## [**Retrieve Special Types**](#retrieve-special-types)
+
+Some Metadata Types like *Profiles*, *Permission Sets*, *Record Types* or *Translations* among others are created by Salesforce on runtime when retrieve it to your local project, according the Metadata Types included into the Package XML files. 
+
+To retrieve the entire data files *without create the package file or modify any other file* Aura Helper has the **Retrieve Special Types** command to allow to the user to select the special types to retrieve.
+
+When execute the command, Aura Helper will show all available special types to download and allow to the user to select one, several or all types to retrieve.
+
+Also you can choose to **Retrieve** data only from your **Local Project** to get and affect only the local metadata types. **Retrive from Auth Org** to include all available data from your org (incluid types that no exists on local) or **Retrieve Mixed** to retrieve only the Metadata Types that exists on yout local project, but will all Org data.
 
 
 ---
-## [**Metadata Files**](#metadata-files)
+<br/>
+<br/>
 
-### [**Repair Dependencies**](#repair-dependencies)
+# [**Salesforce Permissions**](#salesforce-permissions)
 
-### [**Ignore Metadata**](#ignore-metadata)
+## [**Permission Editor**](#permission-editor)
 
-### [**Package Generator**](#package-generator-metadata)
-
-### [**Custom Labels Editor**](#custom-labels-editor)
-
-### [**Create Aura files**](#create-aura-files)
-
-### [**Compare Metadata**](#compare-metadata)
-
-### [**Retrieve Special Types**](#retrieve-special-types)
+## [**Modify Permissions**](#modify-permissions)
 
 
 ---
-## [**Salesforce Permissions**](#salesforce-permissions)
+<br/>
+<br/>
 
-### [**Permission Editor**](#permission-editor)
+# [**Version Control**](#version-control)
 
-### [**Modify Permissions**](#modify-permissions)
+## [**Packages from GIT**](#packages-from-git)
 
-
----
-## [**Version Control**](#version-control)
-
-### [**Packages from GIT**](#packages-from-git)
-
-### [**Merge Packages Files**](#merge-packages-files)
+## [**Merge Packages Files**](#merge-packages-files)
 
 
 ---
-## [**Outline View**](#outline-view)
+<br/>
+<br/>
 
-### [**Apex Code Outline**](#apex-code-outline)
+# [**Outline View**](#outline-view)
 
-### [**Aura Componets Outline**](#aura-components-outline)
+## [**Apex Code Outline**](#apex-code-outline)
 
-### [**Aura JavaScript Outline**](#aura-javascript-outline)
+## [**Aura Componets Outline**](#aura-components-outline)
 
-### [**Metadata XML Files**](#metadata-xml-files)
+## [**Aura JavaScript Outline**](#aura-javascript-outline)
+
+## [**Metadata XML Files**](#metadata-xml-files)
 
 
 ---
-## [**Documentation**](#documentation)
+<br/>
+<br/>
 
-### [**Apex Comments**](#apex-comments)
+# [**Documentation**](#documentation)
 
-### [**Apex Documentation**](#apex-documentation)
+## [**Apex Comments**](#apex-comments)
 
-### [**Aura Documentation**](#aura-documentation)
+## [**Apex Documentation**](#apex-documentation)
+
+## [**Aura Documentation**](#aura-documentation)
