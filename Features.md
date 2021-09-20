@@ -228,7 +228,7 @@ To retrieve the entire data files *without create the package file or modify any
 
 When execute the command, Aura Helper will show all available special types to download and allow to the user to select one, several or all types to retrieve.
 
-Also you can choose to **Retrieve** data only from your **Local Project** to get and affect only the local metadata types. **Retrive from Auth Org** to include all available data from your org (incluid types that no exists on local) or **Retrieve Mixed** to retrieve only the Metadata Types that exists on yout local project, but will all Org data.
+Also you can choose to **Retrieve** data only from your **Local Project** to get and affect only the local metadata types. **Retrive from Auth Org** to include all available data from your org (including types that no exists on local) or **Retrieve Mixed** to retrieve only the Metadata Types that exists on yout local project, but will all Org data.
 
 
 ---
@@ -236,11 +236,22 @@ Also you can choose to **Retrieve** data only from your **Local Project** to get
 <br/>
 
 # [**Salesforce Permissions**](#salesforce-permissions)
+Working with Salesforce permissions from VSCode its a risky task. To recude de errors and make easy edit permissions from VSCode (without dependency from Salesforce) Aura Helper provide two util tools.
+
 
 ## [**Permission Editor**](#permission-editor)
 
+The Permission Editor tool, is a graphic interface to allow the users to edit Permissions file like on Salesforce, with the same validations and depending fields. To use it, go to the permissions files (Profile, Permission Sets or Muting Permission Sets) and press `right click` to open contextual menu and select **AuraHelper: Permission Editor** or open the files on editor a execute the command **AuraHelper: Permission Editor** from command palette.
+
+The permission editor tool has the **same behaviour than salesforce** with fields validations and controlled fields. For example, if you choose ModifyAll permission to one object, Aura Helper will select Automatically the Read, Create, Edit and ViewAll Permissions like Salesfoce (works equals if you unselect permissions)
+
+<br/>
+
 ## [**Modify Permissions**](#modify-permissions)
 
+If the Permission Editor tool allow to the user to edit the permissions files, the **Modify Permissions** tool allow to the user to modify the permissions from any available Metadata Types. For example, in Permission Editor you can edit one permission to edit one or several Apex Classes permissions to the selected file. With the Modify Permissions tool yo can choose one Apex file to modify permissions on one or several permissions files.
+
+To use this tool you can choose one file from the File Explorer and press `right click` to open contextual menu, an select **AuraHelper: Modify Permissions** and Aura Helper will show to you all available permissions Types (Profiles, Permissions Sets...) and allow the user to edit the permissions on all selected files.
 
 ---
 <br/>
