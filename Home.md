@@ -10,4 +10,57 @@ Aura Helper is the [**most complete extension**](#home) to work with salesforce.
 
  Aura Helper contains several tools to increase productivity, facilitate code creation and make more easy work with Salesfoce. Is undoubtedly one of the necessary applications for any [**Salaesforce developer**](https://www.salesforce.com).
 
+ ---
+## ***Table of Contents***
+
+- [**FEATURES**](Features)
+
+    Summary of all Aura Helper explained features.
+
+- [**COMMANDS**](Commands)
+
+    Documentation for every Aura Helper Command and all available option for any command
+
+- [**INTELLISENSE**](Intellisense)
+
+    Documentation to explain all Aura Helper IntelliSense tools and options to learn more about it and work faster.
+
+- [**APEX FORMATTER**](Apex-Formatter)
+
+    Documentation to learn more about the Apex Formatter and all options to configure the format as you want.
+
+- [**OUTLINE VIEW**](Outline-View)
+
+    Learn more about the Outline View to see the file's structure and ow to work with it.
+
+- [**SALESFORCE PERMISSIONS**](Permissions)
+
+    Documentatio with all Aura Helper permissions management tools and how to use it to be more productive.
+
+- [**WORKING WITH GIT**](Git)
+
+    Working with GIT and Aura Helper is really easy. Learn more about it in this section.
+
+- [**DOCUMENTING PROJECT**](Documentation)
+
+    Create documentation is bored, all we know, and Aura Helper can help to you to make this task better and faster.
+
+- [**SETTINGS**](Settings)
+
+    Aura Helper has to many configuration settings. Learn how to use all to the better Aura Helper experience.
+
+- [**SNIPPETS**](Snippets)
+
+    Need code snippets to create code quicky? Aura Helper provide more than 200 code snippets for Aura Components to create hundres of componetns with only one click.
+
+- [**AURA HELPER CLI**](Aura-Helper-CLI)
+
+    Aura Helper is powered by Aura Helper CLI to support the tasks that consume more resources to execute it outside VSCode context to avoid overload the system. Learn more about it because is really util to every user, not only to VSCode.
+
+- [**AURA HELPER FRAMEWORK**](Aura-Helper-Framework)
+
+    Aura Helper and Aura Helper CLI are developed used the new Aura Helper Framework. This Framework created in NodeJS is open source and has to many powerfull modules and tools to create any aplication to work with Salesforce. If you are a Salesforce developer and need to create your own applicatios, Aura Helper Framework can save to you a hundreds hours of code.
+
+ ---
+
 
