@@ -79,9 +79,13 @@ Aura Helper can provide to many IntelliSense options to support Apex Coding. Lik
 <details>
 <summary style="font-size:large; font-weight: bold">Previews</summary>
 
+<<<<<<< HEAD
 ![IntelliSense Example 2](https://media.giphy.com/media/nzTG0wvrq2nxoWUYCF/giphy.gif)
 ![IntelliSense Example 2](https://media.giphy.com/media/ljmaqbM0hwtCgluZDf/giphy.gif)
 ![IntelliSense Example 3](https://media.giphy.com/media/vs9QvOG1HseQSWXFRy/giphy.gif)
+=======
+![Intellisense1](https://media.giphy.com/media/69YFIQUn7rPiLQrWNo/giphy.gif)
+>>>>>>> 715f69912773b24c796579f655c36583c05057e8
 
 </details>
 
