@@ -1,5 +1,5 @@
 # [**Aura Helper Features**](#features)
-All Aura Helper features can be grouped in IntelliSense, Code Format, Metadata files, Salesforce Permissions, Version control, Outline view and Documentation.
+All Aura Helper features can be grouped in IntelliSense, Code Format, Metadata files, Manage Permissions, Version control, Outline view and Documentation.
 
 ---
 
@@ -20,7 +20,7 @@ All Aura Helper features can be grouped in IntelliSense, Code Format, Metadata f
     - [**Create Aura files**](#create-aura-files)
     - [**Compare Metadata**](#compare-metadata)
     - [**Retrieve Special Types**](#retrieve-special-types)
-  - ### [**Salesforce Permissions**](#salesforce-permissions)
+  - ### [**Manage Permissions**](#salesforce-permissions)
     - [**Permission Editor**](#permission-editor)
     - [**Modify Permissions**](#modify-permissions)
   - ### [**Version Control**](#version-control)
@@ -41,7 +41,7 @@ All Aura Helper features can be grouped in IntelliSense, Code Format, Metadata f
 <br/>
 
 # [**IntelliSense**](#intellisense)
-Aura Helper has to many [**IntelliSense**](#intellisense) features to *suggest and autocomplete code*. Aura Helper support and provide [**IntelliSense**](#intellisense) to [**Apex Code**](#aura-code-intellisense) (Classes and Triggers), [**Aura Components**](#aura-components-intellisense) (Componetns, Apps and Events) and [**Aura JavaScript**](#aura-javascript-intellisense) files (Controller.js and Helper.js). Like all IntelliSense options, press `Ctrl + Space` to show all code suggestions. Probably, Aura Helper provide the **most complete IntelliSense** suggestion for Salesforce on VSCode.
+Aura Helper implements the best [**IntelliSense**](#intellisense) system for Salesforce development. Aura Helper support and provide [**IntelliSense**](#intellisense) to [**Apex Code**](#aura-code-intellisense) (Classes and Triggers), [**Aura Components**](#aura-components-intellisense) (Componetns, Apps and Events) and [**Aura JavaScript**](#aura-javascript-intellisense) files (Controller.js and Helper.js). Like all IntelliSense options, press `Ctrl + Space` to show all code suggestions.
 
 
 ## [**Apex Code IntelliSense**](#aura-code-intellisense)
@@ -60,6 +60,8 @@ Aura Helper can provide to many IntelliSense options to support Apex Coding. Lik
 
   - Provide **SOQL IntelliSense** options to complete projection query fields (including Lookup fields) and support to list and show to pick all fields from Lookup relationships (without deep limit). Only need detect the `SELECT` and `FROM` clauses to provide completions. *Also work String queries.* Only need to press `Ctrl + Space` into a query.
 
+  - Provide more and better **on hover information** with the same IntelliSense descriptions style, including documentation links or links to the Salesforce Setup among others.
+
   - List all available **Custom Labels** into your project (need to download to the local project). Write `label.` to show all available labels.
 
   - Create **Customized Apex comments** based on a *user defined template* to addapt comments to any project. You can create your own tags with datasources to replace data automatically. See the [**Apex Comment**](#apex-comments) section on documentation to learn more about it. Only need type `/*` Over every method, class or field to put the comments.
@@ -71,7 +73,14 @@ Aura Helper can provide to many IntelliSense options to support Apex Coding. Lik
   - List all available **Record Types from a SObject** (Name and DeveloperName) and can *replace it to the String value* Example: `Account.yourRecordTypeName` will be transform to `'yourRecordTypeName'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
 
   - List all **picklist values from a SObject field** to *replace it with the picklist value* Example: `Account.picklistField__c.picklistValue` will be transform to `'picklistValue'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
-  
+
+  <br/>
+
+<details>
+<summary style="font-size:large; font-weight: bold">Previews</summary>
+
+</details>
+
 <br/>
 
 ## [**Aura Components IntelliSense**](#aura-components-intellisense)
@@ -237,7 +246,7 @@ Also you can choose to **Retrieve** data only from your **Local Project** to get
 <br/>
 <br/>
 
-# [**Salesforce Permissions**](#salesforce-permissions)
+# [**Manage Permissions**](#salesforce-permissions)
 Working with Salesforce permissions from VSCode its a risky task. To reduce de errors and make easy edit permissions from VSCode (without dependency from Salesforce) Aura Helper provide two util tools.
 
 

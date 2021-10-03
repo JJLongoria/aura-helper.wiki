@@ -66,7 +66,7 @@ Aura Helper has to many commands to execute several operations to make your work
 
 - [**AuraHelper: Generate Aura Documentation**](#aurahelper-generate-aura-documentation)
 
-    Command to Create Aura Documentatio file from the selected Aura Component based on the user defined template.
+    Command to Create Aura Documentation file from the selected Aura Component based on the user defined template.
 
 - [**AuraHelper: Add Method Block to Aura Documentation**](#aurahelper-add-method-block-to-aura-documentation)
 
@@ -96,6 +96,7 @@ Aura Helper has to many commands to execute several operations to make your work
 
 # [**AuraHelper: Implement Interfaces**](#aurahelper-implement-interfaces)
 
+Aura Helper make easy implements Interfaces on Apex Classes with a simple command. When you create a class with one or more implement interfaces, you can execute the command **AuraHelper: Implement Interfaces** to add automatically all methods from interfaces (Only add not existing methods on child).
 
 <br/>
 
