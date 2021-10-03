@@ -75,10 +75,9 @@ Aura Helper can provide to many IntelliSense options to support Apex Coding. Lik
   - List all **picklist values from a SObject field** to *replace it with the picklist value* Example: `Account.picklistField__c.picklistValue` will be transform to `'picklistValue'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
 
   <br/>
-https://raw.githubusercontent.com/JJLongoria/aura-helper/master/resources/images/blue_icon.png
 <details>
 <summary style="font-size:large; font-weight: bold">Previews</summary>
-![Intellisense1](https://github.com/JJLongoria/aura-helper/wiki/master/resources/gifs/ApexIntelliSense1.gif)
+![Intellisense1](https://github.com/JJLongoria/aura-helper/wiki/raw/master/resources/gifs/ApexIntelliSense1.gif)
 </details>
 
 <br/>
