@@ -26,7 +26,7 @@ All Aura Helper features can be grouped in IntelliSense, Code Format, Metadata f
   - ### [**Version Control**](#version-control)
     - [**Packages from GIT**](#packages-from-git)
     - [**Merge Packages Files**](#merge-packages-files)
-    - [**Other Toos**](#other-tools)
+    - [**Other Tools**](#other-tools)
   - ### [**Outline View**](#outline-view)
     - [**Apex Code Outline**](#apex-code-outline)
     - [**Aura Componets Outline**](#aura-components-outline)
@@ -332,7 +332,7 @@ Other importan feature from **Package Generator** tool, is the ability to **merg
 
 Also, you can **merge all files into only one file**. For example, you can select the same files of the las example, but merge all files into only one Package XML File with the content of all files (incluid destructives) or can merge all files into one Destructive XML before or after deploy.
 
-## [**Other Toos**](#other-tools)
+## [**Other Tools**](#other-tools)
 
 Other tools like [**Ignore Metadata**](#ignore-metadata) or [**Repair Dependencies**](#repair-dependencies) can be used to maintance a version control and Project Metadata Integrity. With [**Metadata Comparator**](#compare-metadata) you can compare metadata Between orgs or local and org to check if all is correc. The [**Manage Permissions**](#salesforce-permissions) tools can help to you to maintance Salesforce Permissions into your local project, without Salesforce org.
 
