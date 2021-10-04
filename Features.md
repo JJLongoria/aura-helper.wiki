@@ -26,6 +26,7 @@ All Aura Helper features can be grouped in IntelliSense, Code Format, Metadata f
   - ### [**Version Control**](#version-control)
     - [**Packages from GIT**](#packages-from-git)
     - [**Merge Packages Files**](#merge-packages-files)
+    - [**Other Toos**](#other-tools)
   - ### [**Outline View**](#outline-view)
     - [**Apex Code Outline**](#apex-code-outline)
     - [**Aura Componets Outline**](#aura-components-outline)
@@ -47,6 +48,21 @@ Aura Helper implements the best [**IntelliSense**](#intellisense) system for Sal
 ## [**Apex Code IntelliSense**](#aura-code-intellisense)
 
 Aura Helper can provide to many IntelliSense options to support Apex Coding. Like Salesforce with Apex code, **Apex IntelliSense ignore letter case** to show recomendations. For example, Label. or label. or LaBeL. will be the same and provide the same result.
+
+<details>
+<summary style="font-size:large; font-weight: bold">Previews</summary>
+
+|  |  |
+| :--- | :---: |
+| ![Apex IntelliSense Example 1](https://media.giphy.com/media/nzTG0wvrq2nxoWUYCF/giphy.gif) | ![Apex IntelliSense Example 2](https://media.giphy.com/media/ljmaqbM0hwtCgluZDf/giphy.gif)
+| ![Apex IntelliSense Example 3](https://media.giphy.com/media/vs9QvOG1HseQSWXFRy/giphy.gif)| ![Apex IntelliSense Example 4](https://media.giphy.com/media/69YFIQUn7rPiLQrWNo/giphy.gif)
+| ![Apex IntelliSense Example 5](https://media.giphy.com/media/Tx64mUkkS26EXzD8ul/giphy.gif)| ![Apex IntelliSense Example 6](https://media.giphy.com/media/XqXTMxCBd2dnIP8oB2/giphy.gif)
+| ![Apex IntelliSense Example 7](https://media.giphy.com/media/DnKvudT2kRIsZRHsPc/giphy.gif)| ![Apex IntelliSense Example 8](https://media.giphy.com/media/mOZvNJtl84kJnzDtWr/giphy.gif)
+| ![Apex IntelliSense Example 9](https://media.giphy.com/media/gNb8ZFFUVvmgdDMIkQ/giphy.gif)
+
+</details>
+
+  <br/>
 
   - List all available **classes**, **Enums**, **Interfaces**..., including **Apex Namespaces** and **System classes** with descriptions, documentation links and to much more info. Only need to press `Ctrl + Space`
 
@@ -74,21 +90,26 @@ Aura Helper can provide to many IntelliSense options to support Apex Coding. Lik
 
   - List all **picklist values from a SObject field** to *replace it with the picklist value* Example: `Account.picklistField__c.picklistValue` will be transform to `'picklistValue'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
 
-  <br/>
-
-<details>
-<summary style="font-size:large; font-weight: bold">Previews</summary>
-
-![IntelliSense Example 2](https://media.giphy.com/media/nzTG0wvrq2nxoWUYCF/giphy.gif)
-![IntelliSense Example 2](https://media.giphy.com/media/ljmaqbM0hwtCgluZDf/giphy.gif)
-![IntelliSense Example 3](https://media.giphy.com/media/vs9QvOG1HseQSWXFRy/giphy.gif)
-
-</details>
 
 <br/>
 
 ## [**Aura Components IntelliSense**](#aura-components-intellisense)
 To work with Aura components (Components, Apps and Events), Aura Helper provide to many Intellisense options:
+
+<details>
+<summary style="font-size:large; font-weight: bold">Previews</summary>
+
+|  |  |
+| :--- | :---: |
+| ![Aura IntelliSense Example 1](https://media.giphy.com/media/oJiYT1YGKucndfNwUa/giphy.gif) | ![Aura IntelliSense Example 2](https://media.giphy.com/media/tx7FRgt8ZRQlPY7XLe/giphy.gif)
+| ![Aura IntelliSense Example 3](https://media.giphy.com/media/KA3tmfr9xCuKTrr1hP/giphy.gif)| ![Aura IntelliSense Example 4](https://media.giphy.com/media/iVkJlp8S0wsIBeB0wH/giphy.gif)
+| ![Aura IntelliSense Example 5](https://media.giphy.com/media/tuTAHGI5IxlDxxOlpC/giphy.gif)| ![Aura IntelliSense Example 6](https://media.giphy.com/media/vDOqLuB9H1MvT5Z47u/giphy.gif)
+| ![Aura IntelliSense Example 7](https://media.giphy.com/media/cJVyfb95dOBahPnuJO/giphy.gif)| ![Aura IntelliSense Example 8](https://media.giphy.com/media/tNz4dQmjTczWYsaOHd/giphy.gif)
+| ![Aura IntelliSense Example 9](https://media.giphy.com/media/hRn5ciyM7uOwzromzL/giphy.gif)
+
+</details>
+
+  <br/>
 
   - List all your **Aura Components, Events and Apps**. Only need to write `c:` and press `Ctrl + Space` to show and select any Component. Aura Helper can detect automatically if stast with \< or end with \> to complete it automatically. Example: If you write `c:` and select one component, Aura Helper will be write `<c:myComponent >`, but if you write `<c:`, Aura Helper will be write `<c:myComponent >` and the same in any case.
 
@@ -121,6 +142,21 @@ To work with Aura components (Components, Apps and Events), Aura Helper provide 
 <br/>
 
 ## [**Aura JavaScript IntelliSense**](#aura-javascript-intellisense)
+Aura Helper also implements IntelliSense to JavaSript Aura Files to provide a complete Aura IntelliSense system.
+
+<details>
+<summary style="font-size:large; font-weight: bold">Previews</summary>
+
+|  |  |
+| :--- | :---: |
+| ![JS IntelliSense Example 1](https://media.giphy.com/media/ep9bKDmhbRItaVtO9k/giphy.gif) | ![JS IntelliSense Example 2](https://media.giphy.com/media/MPNNtxarKPX47aI4hA/giphy.gif)
+| ![JS IntelliSense Example 3](https://media.giphy.com/media/cTOFp7ccQol8Ow43Fd/giphy.gif)| ![JS IntelliSense Example 4](https://media.giphy.com/media/R7tzUxqZq58sli9kKE/giphy.gif)
+| ![JS IntelliSense Example 5](https://media.giphy.com/media/dZeK4N7Ej5Y3W4xGnS/giphy.gif)| ![JS IntelliSense Example 6](https://media.giphy.com/media/RJqBkW8QiJI7Txih6G/giphy.gif)
+| ![JS IntelliSense Example 7](https://media.giphy.com/media/yQuUdy4Oh0NfeQPeMN/giphy.gif)| ![JS IntelliSense Example 8](https://media.giphy.com/media/iM1aznbVUBTwFOa5WI/giphy.gif)
+
+</details>
+
+<br/>
 
   - List **All component Aura Attributes**, incluiding *inherited attributes from parent components*. Only need to write `v.` to show all. If you select one attribute, Aura Helper can detect if is called from String to complete with quottes symbol('). For example. If you write `v.` and select one attribute Aura Helper will be write `v.yourAttribute` or `'v.yourAttribute'`.
    
@@ -163,6 +199,8 @@ Aura Helper implements the first exclusive Apex Formatter for VSCode. Only need 
 
 To addapt your formatting style as you like or need, Aura Helper has to many conficuration options on Extension Settings to change the format style. You can find all Apex format settings on Aura Helper extension preferences (**Aura Helper > Apex Format**).
 
+![Apex Formatter Example](https://media.giphy.com/media/4m1cXbWEfDye2FQLPG/giphy.gif)
+
 <br/>
 
 ## [**Compress XML Files**](#compress-xml-files)
@@ -172,6 +210,8 @@ To help developers to work with Git and reduce merge errors among other things, 
 Aura Helper granted always the same order of all XML elements on any file to identify changes better and has an options to select the order  of the XML elements on files. Go to **Aura Helper > Metadata > Xml Sort Order** on extension settings to choose the XML Sort order.
 
 You can compress all XML Files from project or from a folder with **AuraHelper: Compress ALL XML Files** commands or compress a single file with **AuraHelper: Compress XML File**. Aura Helper support to compress XML files from other operations to compress affected files.
+
+![Compress XML Example](https://media.giphy.com/media/TtqJNltAKvDzMBxzw9/giphy.gif)
 
 ---
 <br/>
@@ -260,6 +300,8 @@ The Permission Editor tool, is a graphic interface to allow the users to edit Pe
 
 The permission editor tool has the **same behaviour than salesforce** with fields validations and controlled fields. For example, if you choose ModifyAll permission to one object, Aura Helper will select Automatically the Read, Create, Edit and ViewAll Permissions like Salesfoce (works equals if you unselect permissions)
 
+![Permission Editor Example](https://media.giphy.com/media/WMjhfAwy8h6QXCmw4U/giphy.gif)
+
 <br/>
 
 ## [**Modify Permissions**](#modify-permissions)
@@ -269,6 +311,8 @@ If the Permission Editor tool allow to the user to edit the permissions files, t
 To use this tool you can choose one file from the File Explorer and press `right click` to open contextual menu, an select **AuraHelper: Modify Permissions** and Aura Helper will show to you all available permissions Types (Profiles, Permissions Sets...) and allow the user to edit the permissions on all selected files.
 
 Like the Permission Editor, the Modify Permissions tool has the same behaviour of Salesfoce with validations and controlled fields. For example, if you choose ModifyAll permission to one object, Aura Helper will select Automatically the Read, Create, Edit and ViewAll Permissions like Salesfoce (works equals if you unselect permissions)
+
+![Modify Permissions Example](https://media.giphy.com/media/kygRXnOPLS3w1MzVmA/giphy.gif)
 
 ---
 <br/>
@@ -288,6 +332,10 @@ Other importan feature from **Package Generator** tool, is the ability to **merg
 
 Also, you can **merge all files into only one file**. For example, you can select the same files of the las example, but merge all files into only one Package XML File with the content of all files (incluid destructives) or can merge all files into one Destructive XML before or after deploy.
 
+## [**Other Toos**](#other-tools)
+
+Other tools like [**Ignore Metadata**](#ignore-metadata) or [**Repair Dependencies**](#repair-dependencies) can be used to maintance a version control and Project Metadata Integrity. With [**Metadata Comparator**](#compare-metadata) you can compare metadata Between orgs or local and org to check if all is correc. The [**Manage Permissions**](#salesforce-permissions) tools can help to you to maintance Salesforce Permissions into your local project, without Salesforce org.
+
 ---
 <br/>
 <br/>
@@ -299,18 +347,25 @@ Aura Helper implements features to the VSCode Output Panel to analize the struct
 
 The **Apex Outline** provide information about any Apex Code file, like *Classes*, *Interfaces*, *Triggers*... You can view all Apex Nodes in a tree view to analize better any Apex file. Aura Helper will be show all fields, constants, methods, method parameters, method variables and to much information for any Apex File. Yo can click on any node to go to it on the file. **Provide more and better** information than the Salesforce Outline View.
 
+![Apex Outline Example](https://media.giphy.com/media/70dLcYqzMIg0Pp6WdX/giphy.gif)
+
 ## [**Aura Componets Outline**](#aura-components-outline)
 
 The **Aura Outline** provide information about any Aura Component, Application or Event. You can show all Aura Attributes, Registered events, dependencies... and much more from any Aura file. You can click on any node to go to it on the file.
+
+![Aura Components Outline Example](https://media.giphy.com/media/URcpV8abXHCgrFtwIN/giphy.gif)
 
 ## [**Aura JavaScript Outline**](#aura-javascript-outline)
 
 The **Aura JavaScript Outline** provide information the Controller and Helper JavaScript files. You can see al declared method on the files and click on any method to go to it on the file.
 
+![Aura JavaScript Outline Example](https://media.giphy.com/media/DCXWzmIdCLY8Yd7J9R/giphy.gif)
+
 ## [**Metadata XML Files**](#metadata-xml-files)
 
 The **Metadata XML Outline** provide information of any XML Metadata file. You can select any XML File to view the file structure, tags, values and more. You can click on any XML Element to go to it on the file.
 
+![Metadata XML Outline Example](https://media.giphy.com/media/BYvqU8sGzylLNUqSUT/giphy.gif)
 
 ---
 <br/>
@@ -322,7 +377,13 @@ To Help to the users with the boring documentation tasks, Aura Helper provide he
 ## [**Apex Comments**](#apex-comments)
 Aura Helper provide the **best Apex Comments** system because you can define your own comment template to create comments automatically based on the template. You can addapt the template to the preferred format to create the comments only with write `/**` and Aura Helper will be create the entire comment with the selected information based on the created template.
 
-The Apex Comment Template system is a really powerfull system because allow to the users to create their own custom tags with to many datasources to create the comments and replace the tags with the selected data. For example, you can define your oun @author tag with named @creator, and select Salesforce username as datasource to replace the @creator tag template automatically with the specified data. Work like javadoc, but allow to the users to customize the comments.
+The Apex Comment Template system is a really powerfull system because allow to the users to create their own custom tags with to many datasources to create the comments and replace the tags with the selected data. For example, you can define your oun `@author` tag with named `@creator`, and select Salesforce username as datasource to replace the `@creator` tag template automatically with the specified data. Work like JavaDoc, but allow to the users to customize the comments.
+
+|  |  |
+| :--- | :---: |
+| ![Apex Comment Example 1](https://media.giphy.com/media/W6Xjw28kzGb8psOXj5/giphy.gif) | ![Apex Comment Example 2](https://media.giphy.com/media/DnKvudT2kRIsZRHsPc/giphy.gif) |
+
+
 
 ## [**Apex Documentation**](#apex-documentation)
 
@@ -332,8 +393,16 @@ The documentation will be generated with all classes, and will be grouped into A
 
 To create the Apex Documentation, only need to run the comment **AuraHelper: Create Project Documentation**.
 
+|  |  |
+| :--- | :---: |
+| ![Project Documentation Example 1](https://media.giphy.com/media/ZPkuuGwjxV6lvgxwFV/giphy.gif) | ![Project Documentation Example 2](https://media.giphy.com/media/rkdlNh46enuSfbR7VV/giphy.gif) |
+
 ## [**Aura Documentation**](#aura-documentation)
 
 Like with Apex Documentation, Aura Helper can create the **Aura Documentation file** for any component with a few clicks based on a user defined template. If you comment the Controller and Helper files with the Standard Javascript comment schema, Aura Helper can extract the data to include it into the Aura Documentation.
 
 To create the Aura Documentation only need to run the command **AuraHelper: Generate Aura Documentation** with the Aura doc file active, or can select the file and `rigth click` to open contextual menu and select **AuraHelper: Generate Aura Documentation**. When you execute the command **Aura Helper: Create Aura File** and choose Aura Documentation file, Aura Helper will create the file with the documentation generated.
+
+|  |  |
+| :--- | :---: |
+| ![Aura Documentation Example 1](https://i.imgur.com/IPwVJHy.gif) | ![Aura Documentation Example 2](https://i.imgur.com/SHmaVYH.gif) |
