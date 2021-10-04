@@ -112,7 +112,7 @@ Like with Apex Interfaces, Aura Helper can implement automatically all Abstract 
 
 # [**AuraHelper: Compress XML File**](#aurahelper-compress-xml-file)
 
-To change the XML format for only one Metadata XML file, you can run the command [**AuraHelper: Compress XML File**](#aurahelper-compress-xml-file) with the XML file opened on editor, or can make `right click` on the file in File Explorer and select the option [**AuraHelper: Compress XML File**](#aurahelper-compress-xml-file)
+To change the XML format for only one Metadata XML file, you can run the command [**AuraHelper: Compress XML File**](#aurahelper-compress-xml-file) with the XML file opened on editor, or can press `right click` on the file in File Explorer and select the option [**AuraHelper: Compress XML File**](#aurahelper-compress-xml-file)
 
 ![Compress XML Example](https://media.giphy.com/media/TtqJNltAKvDzMBxzw9/giphy.gif)
 
@@ -120,7 +120,7 @@ To change the XML format for only one Metadata XML file, you can run the command
 
 # [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files)
 
-To change the XML format to all Project XML Metadata Files you can run the command [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files). If you want to compress all XML Files from any folder (and subfolders) you can make `right click` on the folder in File Explorer and select the option [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files)
+To change the XML format to all Project XML Metadata Files you can run the command [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files). If you want to compress all XML Files from any folder (and subfolders) you can press `right click` on the folder in File Explorer and select the option [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files)
 
 ![Compress ALL XML Example](https://media.giphy.com/media/OOPawclNQynOjfl6li/giphy.gif)
 
@@ -138,6 +138,16 @@ When open the [**Package Generator Tool**](#aurahelper-package-generator) you ca
 
 ![Package Generator Local Example](https://media.giphy.com/media/Kupmm73xsL5KYvQgEv/giphy.gif)
 
+**Metadata Icons**: 
+
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/dash.svg?sanitize=true' />: there is no element selected for that Metadata Type or Element. 
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/check.svg?sanitize=true' />: Has almost one element (or Subelement) selected for that Metadata Type or Element.
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/verified.svg?sanitize=true' />: Has all elements (and subelements) selected for that Metadata Type or Element.
+
+To **select all** Meteadata Types press `Select All` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/checklist.svg?sanitize=true' />. If you want to **clear selection** to unselect all elements, press `Clear Selection` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/clear-all.svg?sanitize=true' />.
+
 After select the Metadata Types to add to the package or destructive file, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show a summary of the selected objects (If you want to review before create the file)
 
 ![Package Generator Summary](https://i.imgur.com/MmEU8j8.png)
@@ -152,24 +162,109 @@ From the Summary view, press `Accept` button <img width='16px' src='https://raw.
 
 - **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
 
-![Pckage Generator Create Options](https://i.imgur.com/7otLKIr.png)
+![Package Generator Create Options](https://i.imgur.com/7otLKIr.png)
 
 ## [**Create from Org Metadata Types**](#select-org-data)
 
+To create package from the Metadata Types in your Auth Org, you must select **Download from Org** option. Select only this option will be download data from the Org Namespace, if you want to download all Metadata Types (including Manage Types), you need to select **Download All** too.
 
+![Package Generator Org Example](https://media.giphy.com/media/GPrE2QsPJ4WSBoSORL/giphy.gif)
 
-## [**Merge Several Packages**](#merge-packages)
+**Metadata Icons**: 
+
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/dash.svg?sanitize=true' />: there is no element selected for that Metadata Type or Element. 
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/check.svg?sanitize=true' />: Has almost one element (or Subelement) selected for that Metadata Type or Element.
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/verified.svg?sanitize=true' />: Has all elements (and subelements) selected for that Metadata Type or Element.
+
+To **select all** Meteadata Types press `Select All` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/checklist.svg?sanitize=true' />. If you want to **clear selection** to unselect all elements, press `Clear Selection` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/clear-all.svg?sanitize=true' />.
+
+After select the Metadata Types to add to the package or destructive file, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show a summary of the selected objects (If you want to review before create the file)
+
+![Package Generator Summary](https://i.imgur.com/MmEU8j8.png)
+
+From the Summary view, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to see the options to create and save the Package or Destructive file:
+
+- **Use Wildcards**: Select to use wildcards when apply, that is, when all elements (and subelements) from any Metadata Type are selected. In otherwise, Package Generator will be put all Metadata Types elements and subelements explicit on the file.
+  
+- **Destructive Changes**: Select this option to create a DestructiveChages XML file instead Package XML file.
+  
+- **After Deploy**: If you select *Destructive Changes* option to create the file, by default the generated DestructiveChanges file will be to delete data **before deploy**. If you want to delete data **after deploy** and create a DestructiveChangesPost file, **select this option**.
+
+- **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
+
+![Package Generator Create Options](https://i.imgur.com/7otLKIr.png)
 
 
 ## [**Packages from GIT**](#packages-from-git)
+
+The [**Package Generator Tool**](#aurahelper-package-generator) also can create both files (*Package and Destructive*) from GIT. Aura Helper can analize all GIT changes from two `commits`, `branches` or `tags` to create the most precise package with detected changes. 
+
+Aura Helper can detect changes with **very high precission**, including changes on Metadata types into other files. For example, if you create or delete one custom label from the file. Aura Helper can detect the label and will be add into the package or destructive file.
+
+![Package Generator GIT Example](https://media.giphy.com/media/XkGTpb3Ib6InqiF2G3/giphy.gif)
+
+> **IMPORTANT**
+> 
+> **Source** always must be the old code and **Target** the new code to detect all changes correctly. If you select wrong source or target, Aura Helper can create a really wrong packages.
+
+The Package Generator tool wil be able to the user to select only exists sources, that is, if the project has no tags, Aura Helper don't show tags to select. If you can't see all created tags, branches or commits, press `Fetch` <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/sync.svg?sanitize=true'/> to update your local GIT Database.
+
+After select source and Target and press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show the Create Options:
+
+- **After Deploy**: If you select *Destructive Changes* option to create the file, by default the generated DestructiveChanges file will be to delete data **before deploy**. If you want to delete data **after deploy** and create a DestructiveChangesPost file, **select this option**.
+
+- **Ignore File**: To prevent to include into the package or destructive files some Metadata Types, you can create an *Ignore File* into your project root, and **select this option** to use it **to exclude** the specified Metadata Types on ignore file from the generated files.
+
+- **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
+
+![GIT Create Options](https://i.imgur.com/4TqgIBH.png)
+
+## [**Merge Several Packages**](#merge-packages)
+
+If you has to many package files from little deployments, and need to merge all into one file to deploy all components from the other packages (or any other purpose), Aura Helper can help to you to do this task.
+
+![Package Generator Merge Example](https://media.giphy.com/media/KUNpnJdeaCl0RJ0xHc/giphy.gif)
+
+When you select the package and/or destructive files to merge, you can see all selected files and can press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show the Merge Options:
+
+- **Merge By Type**: This option will be merge all files selected file into one file by type, that is, if you choose three package files, two destructiveChanges and four destructiveChangesPost, Aura Helper will be create **only one Package** file with the package files data, **one destructive** Changes file with the destructiveChanges files and **the same with destructiveChangesPost**.
+
+- **Merge Full Packages**: With this options, all files will be merge into one Package file, including the data from destructiveChanges files.
+
+- **Merge Full Destructive Before**: With this options, all files will be merge into one DestructiveChanges file to delete before deploy, including the data from Package files.
+
+- **Merge Full Destructive After**: With this options, all files will be merge into one DestructiveChangesPost file to delete after deploy, including the data from Package files.
+
+![Package Merge Options](https://i.imgur.com/URscZ1f.png)
+
+When you choose any Merge option, you cann chose a **Custom Folder** to save, or save the generated files into de project manifest folder.
 
 </br>
 
 # [**AuraHelper: Permission Editor**](#aurahelper-permission-editor)
 
+To simplify modify permissions without errors from VSCode (not from Salesforce Interface), Aura Helper provide the [**Permission Editor Tool**](#aurahelper-permission-editor) to edit **any permission file** (*Profiles*, *Permission Sets* and *Muting Permission Sets*). This tool can work with all permissions API Verion, for example, if you work with API 45.0, the [**Permission Editor Tool**](#aurahelper-permission-editor) only will show and modify the permissions available on API 45.
+
+To use the [**Permission Editor Tool**](#aurahelper-permission-editor) can execute the command [**AuraHelper: Permission Editor**](#aurahelper-permission-editor) with the permission file opened on the editor, or press `right click` on the permission file from File Explorer and select [**AuraHelper: Permission Editor**](#aurahelper-permission-editor) option.
+
+![Permission Editor Example](https://media.giphy.com/media/WMjhfAwy8h6QXCmw4U/giphy.gif)
+
+The permission editor tool has the **same behaviour than salesforce** with fields validations and controlled fields. For example, if you choose ModifyAll permission to one object, Aura Helper will select Automatically the Read, Create, Edit and ViewAll Permissions like Salesfoce (works equals if you unselect permissions)
+
 </br>
 
 # [**AuraHelper: Modify Permissions**](#aurahelper-modify-permissions)
+
+If the Permission Editor tool allow to the user to edit the permissions files, the **Modify Permissions** tool allow to the user to modify the permissions from any available Metadata Types. For example, in Permission Editor you can edit one permission to edit one or several Apex Classes permissions to the selected file. With the Modify Permissions tool yo can choose one Apex file to modify permissions on one or several permissions files.
+
+To use the [**Modify Permissions Tool**](#aurahelper-modify-permissions) can execute the command [**AuraHelper: Modify Permissions**](#aurahelper-modify-permissions) with the any file to edit permissions opened on the editor, or press `right click` on the file from File Explorer and select [**AuraHelper: Modify Permissions**](#aurahelper-modify-permissions) option.
+
+
+![Modify Permissions Example](https://media.giphy.com/media/kygRXnOPLS3w1MzVmA/giphy.gif)
+
+Like the Permission Editor, the Modify Permissions tool has the same behaviour of Salesfoce with validations and controlled fields. For example, if you choose ModifyAll permission to one object, Aura Helper will select Automatically the Read, Create, Edit and ViewAll Permissions like Salesfoce (works equals if you unselect permissions)
 
 </br>
 

@@ -253,6 +253,9 @@ Other important feature from Package Generator is the **GIT option** as datasour
 
 Finally, Package Generator can **merge several package or destructive** files into one file by type or merge all files into one single file (to deploy, retrieve or delete data).
 
+![Package Generator Local Example](https://media.giphy.com/media/Kupmm73xsL5KYvQgEv/giphy.gif)
+
+
 <br/>
 
 ## [**Custom Labels Editor**](#custom-labels-editor)
@@ -262,6 +265,8 @@ To work better with **Custom Labels from VSCode** and reduce the Salesforce depe
 You can *create*, *edit*, *delete* and *deploy* to the Auth Org any Custom Label stored into the file. Aura Helper will be validate any Custom Label field to avoid to put wrong values.
 
 To work with the Custom Labels Editor, go to the Custom Labels file and `rigth click` on it to choose **AuraHelper: Custom Labels Editor** option on contextual menu, or execute the command **AuraHelper: Custom Labels Editor** directly from the Command Palette.
+
+![Custom Labels Editor Example](https://media.giphy.com/media/tFVDD0z7qjuYOdgUj0/giphy.gif)
 
 ## [**Create Aura files**](#create-aura-files)
 
@@ -326,11 +331,15 @@ Aura Helper are specially designed to work with GIT and DevOps workflows and has
 
 The **Package Generator** tool can connect with git an analize differences to find all created, edited and delete Metadata files (and types). When run the package generator, select GIT option to allow to the user to choose two **branches, commits or tags** to get the code differences and create the Package XML and Destructive Files according the detected changes. With this option, refactor code are really easy to deploy and can maintenance better your App versions.
 
+![Package Generator GIT Example](https://media.giphy.com/media/XkGTpb3Ib6InqiF2G3/giphy.gif)
+
 ## [**Merge Packages Files**](#merge-packages-files)
 
 Other importan feature from **Package Generator** tool, is the ability to **merge several package and destructive files** (all that you need) into **one file by type**. For example, you can choose three Package XML Files, five Destructive before deploy and two Destructive after deploy, and Aura Helper will be merge all files into only one Package XML with data Package XML files data, and the same with before and after destuctive files.
 
 Also, you can **merge all files into only one file**. For example, you can select the same files of the las example, but merge all files into only one Package XML File with the content of all files (incluid destructives) or can merge all files into one Destructive XML before or after deploy.
+
+![Package Generator Merge Example](https://media.giphy.com/media/KUNpnJdeaCl0RJ0xHc/giphy.gif)
 
 ## [**Other Tools**](#other-tools)
 
