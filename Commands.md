@@ -96,108 +96,144 @@ Aura Helper has to many commands to execute several operations to make your work
 
 # [**AuraHelper: Implement Interfaces**](#aurahelper-implement-interfaces)
 
-Aura Helper make easy implements Interfaces on Apex Classes with a simple command. When you create a class with one or more implement interfaces, you can execute the command **AuraHelper: Implement Interfaces** to add automatically all methods from interfaces (Only add not existing methods on child).
+Aura Helper make easy implements Interfaces on Apex Classes with a simple command. When you create a class with one or more implement interfaces, you can execute the command [**AuraHelper: Implement Interfaces**](#aurahelper-implement-interfaces) to add automatically all methods from interfaces (Only add not existing methods on child).
 
-<br/>
+![Implement Interfaces Example](https://media.giphy.com/media/mOZvNJtl84kJnzDtWr/giphy.gif)
+
+</br>
 
 # [**AuraHelper: Implement Extended Methods**](#aurahelper-implement-extended-methods)
 
+Like with Apex Interfaces, Aura Helper can implement automatically all Abstract and Virtual methods from the parent Class with a simple command. When you create a class with a super class, you can run the command [**AuraHelper: Implement Extended Methods**](#aurahelper-implement-extended-methods) to implement automatically all methods from the super class (Only add not existing methods on child)
 
-<br/>
+![Implement Extended Methods Example](https://media.giphy.com/media/FestQvhC4rhkhHPkeC/giphy.gif)
+
+</br>
 
 # [**AuraHelper: Compress XML File**](#aurahelper-compress-xml-file)
 
+To change the XML format for only one Metadata XML file, you can run the command [**AuraHelper: Compress XML File**](#aurahelper-compress-xml-file) with the XML file opened on editor, or can make `right click` on the file in File Explorer and select the option [**AuraHelper: Compress XML File**](#aurahelper-compress-xml-file)
 
-<br/>
+![Compress XML Example](https://media.giphy.com/media/TtqJNltAKvDzMBxzw9/giphy.gif)
+
+</br>
 
 # [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files)
 
+To change the XML format to all Project XML Metadata Files you can run the command [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files). If you want to compress all XML Files from any folder (and subfolders) you can make `right click` on the folder in File Explorer and select the option [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files)
 
-<br/>
+![Compress ALL XML Example](https://media.giphy.com/media/OOPawclNQynOjfl6li/giphy.gif)
+
+</br>
 
 # [**AuraHelper: Package Generator**](#aurahelper-package-generator)
 
+One of the most powerful and useful tools from Aura Helper is the [**Package Generator Tool**](#aurahelper-package-generator) becuase not only **work** with the **Local or Org Metadata Types**, also can **merge several package files** (and destructive without limit) to create one file by type or merge all into one file, but its most powerful quality is the ability to **generate packages from GIT**. In all cases, run the command [**AuraHelper: Package Generator**](#aurahelper-package-generator) to open the [**Package Generator Tool**](#aurahelper-package-generator).
 
-<br/>
+![Package Generator Example 1](https://media.giphy.com/media/MObAnVeOsxSDhTfgJG/giphy.gif)
+
+## [**Create from Local Metadata Types**](#select-local-data)
+
+When open the [**Package Generator Tool**](#aurahelper-package-generator) you can see several options to choose to create the pacakge. If you do **not select any option** and press `OK`, Aura Helper will be analize your Local Project and show your local Metadata Types to select manually to create the Package (or Destructive) file.
+
+![Package Generator Local Example](https://media.giphy.com/media/Kupmm73xsL5KYvQgEv/giphy.gif)
+
+After select the Metadata Types to add to the package or destructive file, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show a summary of the selected objects (If you want to review before create the file)
+
+![Package Generator Summary](https://i.imgur.com/MmEU8j8.png)
+
+From the Summary view, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to see the options to create and save the Package or Destructive file:
+
+- **Use Wildcards**: Select to use wildcards when apply, that is, when all elements (and subelements) from any Metadata Type are selected. In otherwise, Package Generator will be put all Metadata Types elements and subelements explicit on the file.
+  
+- **Destructive Changes**: Select this option to create a DestructiveChages XML file instead Package XML file.
+  
+- **After Deploy**: If you select *Destructive Changes* option to create the file, by default the generated DestructiveChanges file will be to delete data **before deploy**. If you want to delete data **after deploy** and create a DestructiveChangesPost file, **select this option**.
+
+- **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
+
+![Pckage Generator Create Options](https://i.imgur.com/7otLKIr.png)
+
+## [**Create from Org Metadata Types**](#select-org-data)
+
+
+
+## [**Merge Several Packages**](#merge-packages)
+
+
+## [**Packages from GIT**](#packages-from-git)
+
+</br>
 
 # [**AuraHelper: Permission Editor**](#aurahelper-permission-editor)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Modify Permissions**](#aurahelper-modify-permissions)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Retrieve Special Types**](#aurahelper-retrieve-special-types)
 
+</br>
 
-<br/>
 
 # [**AuraHelper: Metadata Comparator**](#aurahelper-metadata-comparator)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Custom Labels Editor**](#aurahelper-custom-labels-editor)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Repair Project Dependencies**](#aurahelper-repair-project-dependencies)
 
+</br>
 
-<br/>
 
 # [**AuraHelper: Ignore Metadata from Project**](#aurahelper-ignore-metadata-from-project)
 
+</br>
 
-<br/>
 
 # [**AuraHelper: Edit Apex Comment Template**](#aurahelper-edit-apex-comment-template)
 
+</br>
 
-<br/>
 
 # [**AuraHelper: Edit Aura Documentation Template**](#aurahelper-edit-aura-documentation-template)
 
+</br>
 
-<br/>
 
 # [**AuraHelper: Create Project Documentation**](#aurahelper-create-project-documentation)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Generate Aura Documentation**](#aurahelper-generate-aura-documentation)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Add Method Block to Aura Documentation**](#aurahelper-add-method-block-to-aura-documentation)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: New Aura File**](#aurahelper-new-aura-file)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Add JavaScript Aura function**](#aurahelper-add-javascript-aura-function)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Refresh All SObjects Definitions**](#aurahelper-refresh-all-sobjects-definitions)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Refresh SObject Definition**](#aurahelper-refresh-sobject-definition)
 
-
-<br/>
+</br>
 
 # [**AuraHelper: Clear Problems Panel**](#aurahelper-clear-problems-panel)
+
+</br>
