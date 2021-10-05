@@ -270,6 +270,38 @@ Like the Permission Editor, the Modify Permissions tool has the same behaviour o
 
 # [**AuraHelper: Retrieve Special Types**](#aurahelper-retrieve-special-types)
 
+Some Metadata Types like **Profiles**, **Permission Sets**, **Record Types** or *Translations* among others are created by Salesforce on runtime when retrieve it to your local project, according the Metadata Types included into the Package XML files. With this comand you can retrieve only the **Custom Objects XML File** too. This command is specially desgined to **work with GIT** but can be useful in other use cases.
+
+Work with this Metadata Types can be horrible in some cases, specially if you work with GIT and need to maintance branches integrity only with the modified data for the feature, and not include other information from other features when you retrieve the data to your local project. To make it easy, you can run the command [**AuraHelper: Retrieve Special Types**](#aurahelper-retrieve-special-types) to choose the Metadata Types to retrive, and Aura Helper will retrieve only the selected Metadata Types with the selected information, and do not affect to other Metadata Files. For example, you can retrieve the entire profile data to the selected profiles without retrieve ApexClasses, CustomObject, CustomFields....
+
+**Metadata Icons**: 
+
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/dash.svg?sanitize=true' />: there is no element selected for that Metadata Type or Element. 
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/check.svg?sanitize=true' />: Has almost one element (or Subelement) selected for that Metadata Type or Element.
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/verified.svg?sanitize=true' />: Has all elements (and subelements) selected for that Metadata Type or Element.
+
+To **select all** Meteadata Types press `Select All` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/checklist.svg?sanitize=true' />. If you want to **clear selection** to unselect all elements, press `Clear Selection` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/clear-all.svg?sanitize=true' />.
+
+After select the Metadata Types to retrieve, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show a summary of the selected objects (If you want to review before retrieve)
+
+This command can take several minutes, depends to your Internet connection, your Salesforce Environment among other variables.
+
+To retrieve the data that you need, this command has three different options to choose the better to you in any case:
+>---
+> - **From Local**: This option only will be retrieve the data stored in your local project, without include other information from the org, that is, Aura Helper will be show only the special types in your local project, and only include information from the local files. 
+>  
+>   For example, if you only has Profiles and RecordTypes in your local project as special types, Aura Helper only show Profiles and RecordTypes to choose, and only show the Profiles and RecordTypes stored in your local project. If you choose some Profiles to retrieve, and you only has ApexClasses, Visualforces and CustomObject into your local project, Aura Helper only will include the information about the ApexClasses, Visualforces and Objects stored in your local project.
+>---
+> - **From Org**: Unlike the "From Local" option, if you choose retrieve From Org, Aura Helper will be show all available Special Types into your Auth Org and will be include all related data from the Auth org, ignoring the Metadata Types in your local project.
+>
+>   For Example, if you choose retrieve From Org, Aura Helper wil be show all available Special Types to Retrieve and if you chosee some profiles, Aura Helper will be include all related Data from the org with the selected profiles. (ApexClasses, Visualforces, RecordTypes, Layouts, CustomFields, CustomObjects...)
+>---
+>- **Mixed**: The Mixed option is merge between "From Local" and "From Org" options because only will be show the Special Types stored in your local project, but will be include all data from the Auth Org, ignoring the local project data.
+>
+>    For Example, if you only has Profiles and RecordTypes in your local project as special types, Aura Helper only show Profiles and RecordTypes to choose, and only show the Profiles and RecordTypes stored in your local project. If you choose some profiles to retrieve, Aura Helper will be include all related information from the Org, not from the local project. (ApexClasses, Visualforces, RecordTypes, Layouts, CustomFields, CustomObjects...)
+>---
 </br>
 
 
