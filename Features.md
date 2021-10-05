@@ -155,37 +155,36 @@ Aura Helper also implements IntelliSense to JavaSript Aura Files to provide a co
 
 </details>
 
-<br/>
-
-  - List **All component Aura Attributes**, incluiding *inherited attributes from parent components*. Only need to write `v.` to show all. If you select one attribute, Aura Helper can detect if is called from String to complete with quottes symbol('). For example. If you write `v.` and select one attribute Aura Helper will be write `v.yourAttribute` or `'v.yourAttribute'`.
-   
-  - List **All Apex Controller Methods**, including *inherited method from parent components*. Only need to write `c.` to show all. If you select one function, Aura Helper can detect if is called from String to complete with quottes symbol('). For example. If you write `c.` and select one attribute Aura Helper will be write `c.myMethod` or `'c.myMethod'`.
-
-  - Complete **Apex Classes Method Params Object** automatically. When you write `c.` and list all Apex Controller Functions, you will see some elements like `c.myMethod.params`. If you select one of this, Aura Helper will bne write the Javascript object with all fields and comments with the datatype. Aura Helper can detect where is called to complete the body according the use case.
-
-  - List all **Helper file Functions**, including *inherited functions from parent components*. Only need to write `helper.` to show all.
-
-  - List all available **classes**, **Enums**, **Interfaces**..., including **Apex Namespaces** and **System classes** with descriptions, documentation links and to much more info. Only need to press `Ctrl + Space`
-
+>---
+>  - List **All component Aura Attributes**, incluiding *inherited attributes from parent components*. Only need to write `v.` to show all. If you select one attribute, Aura Helper can detect if is called from String to complete with quottes symbol('). For example. If you write `v.` and select one attribute Aura Helper will be write `v.yourAttribute` or `'v.yourAttribute'`.
+>---
+>  - List **All Apex Controller Methods**, including *inherited method from parent components*. Only need to write `c.` to show all. If you select one function, Aura Helper can detect if is called from String to complete with quottes symbol('). For example. If you write `c.` and select one attribute Aura Helper will be write `c.myMethod` or `'c.myMethod'`.
+>---
+>  - Complete **Apex Classes Method Params Object** automatically. When you write `c.` and list all Apex Controller Functions, you will see some elements like `c.myMethod.params`. If you select one of this, Aura Helper will bne write the Javascript object with all fields and comments with the datatype. Aura Helper can detect where is called to complete the body according the use case.
+>---
+>  - List all **Helper file Functions**, including *inherited functions from parent components*. Only need to write `helper.` to show all.
+>---
+>  - List all available **classes**, **Enums**, **Interfaces**..., including **Apex Namespaces** and **System classes** with descriptions, documentation links and to much more info. Only need to press `Ctrl + Space`
+>---
   - List all **methods**, **class fields,**, **inner classes** and other **class members** from All **System Classes and Namespaces** (more than 1000 classes). Only need to press `Ctrl + Space`
-
-  - List all available **Custom Labels** into your project (need to download to the local project). Write `label.` to show all available labels. When select one label, Aura Helper automatically will be put the Custom Labels format on Aura JavaScript files. (Example: if select `Label.thisIsOneLabel` Aura Helper type `$A.get('$Label.c.thisIsOneLabel')` or `$A.get('$Label.yourNamespace.thisIsOneLabel')` if has a Namespace active in your org)
-  
-  - Provide **SOQL IntelliSense** options to complete projection query fields (including Lookup fields) and support to list and show to pick all fields from Lookup relationships (without deep limit). Only need detect the `SELECT` and `FROM` clauses to provide completions. *Also work String queries.* Only need to press `Ctrl + Space` into a query.
-
-  - List all available **SObjects** stored in your org (need to execute *Refresh All SObjects Index* command) or list all available SObjects into your local project. Only need to press `Ctrl + Space` 
-
-  - List all **fields from an SObject** if you write the API Name (And all field related information). Example: Write `Account.` to show all Account fields.
-
-  - List all available **Record Types from a SObject** (Name and DeveloperName) and can *replace it to the String value* Example: `Account.yourRecordTypeName` will be transform to `'yourRecordTypeName'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
-
-  - List all **picklist values from a SObject field** to *replace it with the picklist value* Example: `Account.picklistField__c.picklistValue` will be transform to `'picklistValue'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
-
-  - **Some utils Snippets** (with variants) to create JavaScript unit codes easy. Only need to write `js.` to show all snippets.
+>---
+>  - List all available **Custom Labels** into your project (need to download to the local project). Write `label.` to show all available labels. When select one label, Aura Helper automatically will be put the Custom Labels format on Aura JavaScript files. (Example: if select `Label.thisIsOneLabel` Aura Helper type `$A.get('$Label.c.thisIsOneLabel')` or `$A.get('$Label.yourNamespace.thisIsOneLabel')` if has a Namespace active in your org)
+>---  
+>  - Provide **SOQL IntelliSense** options to complete projection query fields (including Lookup fields) and support to list and show to pick all fields from Lookup relationships (without deep limit). Only need detect the `SELECT` and `FROM` clauses to provide completions. *Also work String queries.* Only need to press `Ctrl + Space` into a query.
+>---
+>  - List all available **SObjects** stored in your org (need to execute *Refresh All SObjects Index* command) or list all available SObjects into your local project. Only need to press `Ctrl + Space` 
+>---
+>  - List all **fields from an SObject** if you write the API Name (And all field related information). Example: Write `Account.` to show all Account fields.
+>---
+>  - List all available **Record Types from a SObject** (Name and DeveloperName) and can *replace it to the String value* Example: `Account.yourRecordTypeName` will be transform to `'yourRecordTypeName'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
+>---
+>  - List all **picklist values from a SObject field** to *replace it with the picklist value* Example: `Account.picklistField__c.picklistValue` will be transform to `'picklistValue'`. Aura Helper can detect if the suggetion is on a String to put or not the quottes symbol (')
+>---
+>  - **Some utils Snippets** (with variants) to create JavaScript unit codes easy. Only need to write `js.` to show all snippets.
+>---
 
 ----
 
-<br/>
 <br/>
 
 # [**Code Format**](#code-format)
@@ -229,7 +228,7 @@ To use this feature only need to execut the command **AuraHelper: Repair Project
 
 When you run the command, Aura Helper will show to you all supported types (included in your local project) to allow to you to choose the Metadata Types to repair (To a better code maintance). Also you can use an `.ahignore.json` file to ignore some Metadata Types from repair operations.
 
-<br/>
+![Repair Dependencies Example](https://media.giphy.com/media/fTLAtFV10nM6AULXNa/giphy.gif)
 
 ## [**Ignore Metadata**](#ignore-metadata)
 Like Repair dependencies tool, the **Ignore Metadata** command has the same porpouse, maintenance your local *project integrity and cosistency* to deploy it with less errors, specially if work with git.
@@ -240,7 +239,8 @@ This tool wil be **helpfull** in some cases, like *Custom Labels* with different
 
 To ignore metadata, you need an `.ahignore.json` file to use it with the commands. You can has a single `.ahignore.json` file into your root project, like `.gitignore` to use it automatically, or can has several `.ahignore.json` files, with different names and locations and choose the preferred file when run the command to make the tool more flexible.
 
-<br/>
+![Ignore Metadata Example](https://media.giphy.com/media/NzPMUlwOvC5g4pmFpm/giphy.gif)
+
 
 ## [**Package Generator**](#package-generator-metadata)
 
@@ -273,11 +273,15 @@ To simplify work with Aura Components, Aura Helper can create **any Aura Compone
 
 All files will be created with a simple default template except the **Aura Documentation File**, this file will be created automatically with the content of the documentation based on the user defined template. See [**Aura Documentation**](#aura-documentation) section to learn more about Aura Documentation features from Aura Helper.
 
+![Create Aura File Example](https://media.giphy.com/media/WvksOzFyIQKdIY3TRb/giphy.gif)
+
 ## [**Compare Metadata**](#compare-metadata)
 
 Like other tools, the **Metadata Comparator** tool are designed to maintenance the local project consistency and help to the users to maintenance the itegrity between environments.
 
 With this feature, you can compare your **Local project with the Auth Rrg** to detect the Metadata Types that exists on the Auth Org but not exists on your local project. Also can **compare two Orgs** to get the Metadata Types that exists and not between two orgs.
+
+![Metadata Comparator Example](https://media.giphy.com/media/F1au9yQl2MMvYytEgK/giphy.gif)
 
 ## [**Retrieve Special Types**](#retrieve-special-types)
 
@@ -289,9 +293,9 @@ When execute the command, Aura Helper will show all available special types to d
 
 Also you can choose to **Retrieve** data only from your **Local Project** to get and affect only the local metadata types. **Retrive from Auth Org** to include all available data from your org (including types that no exists on local) or **Retrieve Mixed** to retrieve only the Metadata Types that exists on yout local project, but will all Org data.
 
+![Retrive Special Types Example](https://media.giphy.com/media/ZWtwJEtpOUEUnxPsVy/giphy.gif)
 
 ---
-<br/>
 <br/>
 
 # [**Manage Permissions**](#salesforce-permissions)

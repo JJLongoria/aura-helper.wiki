@@ -8,7 +8,11 @@ Documentation under construction, Probably some information is missing but not f
 
 Aura Helper is the [**most complete extension**](#home) to work with salesforce. Aura Helper provide to many [**IntelliSense suggestions**](intellisense) and code completion options to Apex and Aura code. Can work with [**Salesfoce XML Metadata**](Metadata) files and edit some files with **graphic interface to minimize errors**. Has the first exclusive [**Apex Formatter**](Apex-Formatter) with configurable options to format your code as you like. Can work with [**GIT and detect changes**](Git) for create packages files (and destructive too). Create a complete [**Apex and Aura documentation**](Documentation) with a few clicks. and to much more.
 
+> Aura Helper not only works with any Salesforce project, it is also **specially prepared** to work with **GIT and Salesforce**, **DevOps** and **Continuous Integration** and has many tools designed to maintain the integrity of the local project and / or organizations, among other important tools to DevOps workflows.
+
  Aura Helper contains several tools to increase productivity, facilitate code creation and make more easy work with Salesfoce. Is undoubtedly one of the necessary applications for any [**Salesforce developer**](https://www.salesforce.com).
+
+
 
  ---
 ## ***Table of Contents***

@@ -154,15 +154,17 @@ After select the Metadata Types to add to the package or destructive file, press
 
 From the Summary view, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to see the options to create and save the Package or Destructive file:
 
-- **Use Wildcards**: Select to use wildcards when apply, that is, when all elements (and subelements) from any Metadata Type are selected. In otherwise, Package Generator will be put all Metadata Types elements and subelements explicit on the file.
-  
-- **Destructive Changes**: Select this option to create a DestructiveChages XML file instead Package XML file.
-  
-- **After Deploy**: If you select *Destructive Changes* option to create the file, by default the generated DestructiveChanges file will be to delete data **before deploy**. If you want to delete data **after deploy** and create a DestructiveChangesPost file, **select this option**.
-
-- **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
-
 ![Package Generator Create Options](https://i.imgur.com/7otLKIr.png)
+
+>---
+>- **Use Wildcards**: Select to use wildcards when apply, that is, when all elements (and subelements) from any Metadata Type are selected. In otherwise, Package Generator will be put all Metadata Types elements and subelements explicit on the file.
+>--- 
+>- **Destructive Changes**: Select this option to create a DestructiveChages XML file instead Package XML file.
+>---  
+>- **After Deploy**: If you select *Destructive Changes* option to create the file, by default the generated DestructiveChanges file will be to delete data **before deploy**. If you want to delete data **after deploy** and create a DestructiveChangesPost file, **select this option**.
+>---
+>- **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
+>---
 
 ## [**Create from Org Metadata Types**](#select-org-data)
 
@@ -186,16 +188,16 @@ After select the Metadata Types to add to the package or destructive file, press
 
 From the Summary view, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to see the options to create and save the Package or Destructive file:
 
-- **Use Wildcards**: Select to use wildcards when apply, that is, when all elements (and subelements) from any Metadata Type are selected. In otherwise, Package Generator will be put all Metadata Types elements and subelements explicit on the file.
-  
-- **Destructive Changes**: Select this option to create a DestructiveChages XML file instead Package XML file.
-  
-- **After Deploy**: If you select *Destructive Changes* option to create the file, by default the generated DestructiveChanges file will be to delete data **before deploy**. If you want to delete data **after deploy** and create a DestructiveChangesPost file, **select this option**.
-
-- **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
-
 ![Package Generator Create Options](https://i.imgur.com/7otLKIr.png)
-
+>---
+>- **Use Wildcards**: Select to use wildcards when apply, that is, when all elements (and subelements) from any Metadata Type are selected. In otherwise, Package Generator will be put all Metadata Types elements and subelements explicit on the file.
+>---
+>- **Destructive Changes**: Select this option to create a DestructiveChages XML file instead Package XML file.
+>---
+>- **After Deploy**: If you select *Destructive Changes* option to create the file, by default the generated DestructiveChanges file will be to delete data **before deploy**. If you want to delete data **after deploy** and create a DestructiveChangesPost file, **select this option**.
+>---
+>- **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
+>---
 
 ## [**Packages from GIT**](#packages-from-git)
 
@@ -213,13 +215,15 @@ The Package Generator tool wil be able to the user to select only exists sources
 
 After select source and Target and press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show the Create Options:
 
-- **After Deploy**: If you select *Destructive Changes* option to create the file, by default the generated DestructiveChanges file will be to delete data **before deploy**. If you want to delete data **after deploy** and create a DestructiveChangesPost file, **select this option**.
-
-- **Ignore File**: To prevent to include into the package or destructive files some Metadata Types, you can create an *Ignore File* into your project root, and **select this option** to use it **to exclude** the specified Metadata Types on ignore file from the generated files.
-
-- **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
-
 ![GIT Create Options](https://i.imgur.com/4TqgIBH.png)
+
+>---
+>- **After Deploy**: If you select *Destructive Changes* option to create the file, by default the generated DestructiveChanges file will be to delete data **before deploy**. If you want to delete data **after deploy** and create a DestructiveChangesPost file, **select this option**.
+>---
+>- **Ignore File**: To prevent to include into the package or destructive files some Metadata Types, you can create an *Ignore File* into your project root, and **select this option** to use it **to exclude** the specified Metadata Types on ignore file from the generated files.
+>---
+>- **Custom Folder**: By default, the Package Generator tool create the files into the project manifest folder. If you want to create the files into another folder, **select this options**.
+>---
 
 ## [**Merge Several Packages**](#merge-packages)
 
@@ -229,15 +233,16 @@ If you has to many package files from little deployments, and need to merge all 
 
 When you select the package and/or destructive files to merge, you can see all selected files and can press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show the Merge Options:
 
-- **Merge By Type**: This option will be merge all files selected file into one file by type, that is, if you choose three package files, two destructiveChanges and four destructiveChangesPost, Aura Helper will be create **only one Package** file with the package files data, **one destructive** Changes file with the destructiveChanges files and **the same with destructiveChangesPost**.
-
-- **Merge Full Packages**: With this options, all files will be merge into one Package file, including the data from destructiveChanges files.
-
-- **Merge Full Destructive Before**: With this options, all files will be merge into one DestructiveChanges file to delete before deploy, including the data from Package files.
-
-- **Merge Full Destructive After**: With this options, all files will be merge into one DestructiveChangesPost file to delete after deploy, including the data from Package files.
-
 ![Package Merge Options](https://i.imgur.com/URscZ1f.png)
+>---
+>- **Merge By Type**: This option will be merge all files selected file into one file by type, that is, if you choose three package files, two destructiveChanges and four destructiveChangesPost, Aura Helper will be create **only one Package** file with the package files data, **one destructive** Changes file with the destructiveChanges files and **the same with destructiveChangesPost**.
+>---
+>- **Merge Full Packages**: With this options, all files will be merge into one Package file, including the data from destructiveChanges files.
+>---
+>- **Merge Full Destructive Before**: With this options, all files will be merge into one DestructiveChanges file to delete before deploy, including the data from Package files.
+>---
+>- **Merge Full Destructive After**: With this options, all files will be merge into one DestructiveChangesPost file to delete after deploy, including the data from Package files.
+>---
 
 When you choose any Merge option, you cann chose a **Custom Folder** to save, or save the generated files into de project manifest folder.
 
@@ -274,6 +279,9 @@ Some Metadata Types like **Profiles**, **Permission Sets**, **Record Types** or 
 
 Work with this Metadata Types can be horrible in some cases, specially if you work with GIT and need to maintance branches integrity only with the modified data for the feature, and not include other information from other features when you retrieve the data to your local project. To make it easy, you can run the command [**AuraHelper: Retrieve Special Types**](#aurahelper-retrieve-special-types) to choose the Metadata Types to retrive, and Aura Helper will retrieve only the selected Metadata Types with the selected information, and do not affect to other Metadata Files. For example, you can retrieve the entire profile data to the selected profiles without retrieve ApexClasses, CustomObject, CustomFields....
 
+![Retrive Special Types Example](https://media.giphy.com/media/ZWtwJEtpOUEUnxPsVy/giphy.gif)
+
+
 **Metadata Icons**: 
 
 - <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/dash.svg?sanitize=true' />: there is no element selected for that Metadata Type or Element. 
@@ -284,11 +292,18 @@ Work with this Metadata Types can be horrible in some cases, specially if you wo
 
 To **select all** Meteadata Types press `Select All` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/checklist.svg?sanitize=true' />. If you want to **clear selection** to unselect all elements, press `Clear Selection` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/clear-all.svg?sanitize=true' />.
 
-After select the Metadata Types to retrieve, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show a summary of the selected objects (If you want to review before retrieve)
+After select the Metadata Types to retrieve, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show a summary of the selected objects (If you want to review before retrieve). From the Summary view, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to see the option to choose to **Compress** all affected XML Files.
 
-This command can take several minutes, depends to your Internet connection, your Salesforce Environment among other variables.
+![Retrive Special Types Summary](https://i.imgur.com/YfH1hzC.png)
+
+> **IMPORTANT**
+> 
+> This command can take several minutes, depends to your Internet connection, your Salesforce Environment among other variables.
 
 To retrieve the data that you need, this command has three different options to choose the better to you in any case:
+
+![Retrive Special Types Options](https://i.imgur.com/6DBlFou.png)
+
 >---
 > - **From Local**: This option only will be retrieve the data stored in your local project, without include other information from the org, that is, Aura Helper will be show only the special types in your local project, and only include information from the local files. 
 >  
@@ -302,23 +317,80 @@ To retrieve the data that you need, this command has three different options to 
 >
 >    For Example, if you only has Profiles and RecordTypes in your local project as special types, Aura Helper only show Profiles and RecordTypes to choose, and only show the Profiles and RecordTypes stored in your local project. If you choose some profiles to retrieve, Aura Helper will be include all related information from the Org, not from the local project. (ApexClasses, Visualforces, RecordTypes, Layouts, CustomFields, CustomObjects...)
 >---
+
 </br>
 
 
 # [**AuraHelper: Metadata Comparator**](#aurahelper-metadata-comparator)
 
+Aura Helper not only works with any Salesforce project, it is also specially prepared to work with **GIT and Salesforce**, **Devops** and **Continuous Integration** and has many tools designed to maintain the integrity of the project and / or organizations. The [**Metadata Comparator Tool**](#aurahelper-metadata-comparator) is one of those tools.
+
+With The [**Metadata Comparator Tool**](#aurahelper-metadata-comparator) you can compare the Metadata Types between your local project and your auth org, or compare the Metadata Types between two orgs (Must be authorized in the system). To use this tool, execute the command [**AuraHelper: Metadata Comparator**](#aurahelper-metadata-comparator).
+
+![Metadata Comparator Example](https://media.giphy.com/media/F1au9yQl2MMvYytEgK/giphy.gif)
+
+**Metadata Icons**: 
+
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/dash.svg?sanitize=true' />: there is no element selected for that Metadata Type or Element. 
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/check.svg?sanitize=true' />: Has almost one element (or Subelement) selected for that Metadata Type or Element.
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/verified.svg?sanitize=true' />: Has all elements (and subelements) selected for that Metadata Type or Element.
+
+To **select all** Meteadata Types press `Select All` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/checklist.svg?sanitize=true' />. If you want to **clear selection** to unselect all elements, press `Clear Selection` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/clear-all.svg?sanitize=true' />. Also you can delete the selected data from the Org with the button `Delete` <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/trash.svg?sanitize=true' />
+
+The [**Metadata Comparator Tool**](#aurahelper-metadata-comparator) has two options two compare Metadata Types:
+
+![Metadata Comparator Options](https://i.imgur.com/HyNszSe.png)
+
+>---
+> - **Compare Local and Org**: This option will compare yout local project Metadata Types with the auth org Metadata Types to show the Metadata Types that exists on your Auth org but do not exists on yout local project. This option only will be compare the existing Metadata Types into your local project, that is, if you only has Apex Classes and Triggers into your local project, only compare ApexClasses and Triggers from the Auth org.
+>---
+> - **Compare Different Orgs**: With this option you can choose between two different org authorized in the system to compare the Metadata Types from the Orgs. When select this option, you can choose one Org as source and another as target to compare. The result are the Metadata types that exists on the source, but no exists on the target org.
+>---
 </br>
 
 # [**AuraHelper: Custom Labels Editor**](#aurahelper-custom-labels-editor)
+
+To simplify work with Custom Labels from VSCode and working faster with less errors, Aura Helper implements the [**Custom Labels Editor**](#aurahelper-custom-labels-editor) to edit the Custom Labels file from VSCode with a graphic interface and the same Salesforce validations.
+
+> **IMPORTANT**
+> 
+> To work with this tool you need to download the Custom Labels to your local project
+
+To use this tool you can press `right click` on the custom labels file in File Explorer and select the option [**AuraHelper: Custom Labels Editor**](#aurahelper-custom-labels-editor) or can run the command [**AuraHelper: Custom Labels Editor**](#aurahelper-custom-labels-editor) on any moment.
+
+![Custom Labels Editor Example](https://media.giphy.com/media/tFVDD0z7qjuYOdgUj0/giphy.gif)
+
+you can **create** a new label with `Add` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/add.svg?sanitize=true' />, Select any label to **edit**, or **delete** the selected label from the file and Org with `Delete` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/trash.svg?sanitize=true' />
+
+After create or modify labels, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show a summary of the modified labels (If you want to review before save). 
+
+![Custom Labels Editor Summary](https://i.imgur.com/qIhmvGu.png)
+
+From the Summary view, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to see the save options:
+
+![Custom Labels Save Options](https://i.imgur.com/aeZPDnG.png)
+
+From the Summary view, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to see the save options:
+
+>---
+> - **Compres**: Select this option to compress the Custom Labels file.
+>---
+> - **Deploy to Org**: If you want to deploy the created or edited labels, select this option.
+>---
 
 </br>
 
 # [**AuraHelper: Repair Project Dependencies**](#aurahelper-repair-project-dependencies)
 
+![Repair Dependencies Example](https://media.giphy.com/media/fTLAtFV10nM6AULXNa/giphy.gif)
+
 </br>
 
-
 # [**AuraHelper: Ignore Metadata from Project**](#aurahelper-ignore-metadata-from-project)
+
+![Ignore Metadata Example](https://media.giphy.com/media/NzPMUlwOvC5g4pmFpm/giphy.gif)
 
 </br>
 
@@ -346,6 +418,8 @@ To retrieve the data that you need, this command has three different options to 
 </br>
 
 # [**AuraHelper: New Aura File**](#aurahelper-new-aura-file)
+
+![Create Aura File Example](https://media.giphy.com/media/WvksOzFyIQKdIY3TRb/giphy.gif)
 
 </br>
 
