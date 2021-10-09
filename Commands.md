@@ -52,17 +52,13 @@ Aura Helper has to many commands to execute several operations to make your work
 
     Command to ignore any Metadata Type from the project. Use `.ahignore.json` to specify Metadata Types to ignore.
 
-- [**AuraHelper: Edit Apex Comment Template**](#aurahelper-edit-apex-comment-template)
+- [**AuraHelper: New Aura File**](#aurahelper-new-aura-file)
 
-    Command to edit Apex Comment Template to create your own Apex Comments and tags.
+    Command to create any Aura File from a component
 
 - [**AuraHelper: Edit Aura Documentation Template**](#aurahelper-edit-aura-documentation-template)
 
     Command to edit the Aura Documentation Template to create Aura Documentation Automatically as you like.
-
-- [**AuraHelper: Create Project Documentation**](#aurahelper-create-project-documentation)
-
-    Command to create the Project Documentation from Apex Code with the comments data. The comments must be the same structure of the template to analize it better.
 
 - [**AuraHelper: Generate Aura Documentation**](#aurahelper-generate-aura-documentation)
 
@@ -72,9 +68,13 @@ Aura Helper has to many commands to execute several operations to make your work
 
     Command to add new method block documentation to the Aura Documentation file.
 
-- [**AuraHelper: New Aura File**](#aurahelper-new-aura-file)
+- [**AuraHelper: Edit Apex Comment Template**](#aurahelper-edit-apex-comment-template)
 
-    Command to create any Aura File from a component
+    Command to edit Apex Comment Template to create your own Apex Comments and tags.
+
+- [**AuraHelper: Create Project Documentation**](#aurahelper-create-project-documentation)
+
+    Command to create the Project Documentation from Apex Code with the comments data. The comments must be the same structure of the template to analize it better.
 
 - [**AuraHelper: Add JavaScript Aura function**](#aurahelper-add-javascript-aura-function)
 
@@ -384,57 +384,604 @@ From the Summary view, press `Accept` button <img width='16px' src='https://raw.
 
 # [**AuraHelper: Repair Project Dependencies**](#aurahelper-repair-project-dependencies)
 
+To help developers to **maintenance local project integrity** (specially if work with **GIT**), Aura Helper can **check or repair** dependencies errors on your local project, but only work with local data, without connect with your org.
+
+To Check or Repair dependencies, only need to run the command [**AuraHelper: Repair Project Dependencies**](#aurahelper-repair-project-dependencies) and Aura Helper will show the options to check or repair and all supported metadata types from your local project. Aura Helper can repair all XML Files that reference any Metadata Type (like profiles, custom applications and other types, about 80 Metadata Types).
+
 ![Repair Dependencies Example](https://media.giphy.com/media/fTLAtFV10nM6AULXNa/giphy.gif)
+
+**Metadata Icons**: 
+
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/dash.svg?sanitize=true' />: there is no element selected for that Metadata Type or Element. 
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/check.svg?sanitize=true' />: Has almost one element (or Subelement) selected for that Metadata Type or Element.
+  
+- <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/verified.svg?sanitize=true' />: Has all elements (and subelements) selected for that Metadata Type or Element.
+
+To **select all** Meteadata Types press `Select All` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/checklist.svg?sanitize=true' />. If you want to **clear selection** to unselect all elements, press `Clear Selection` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/clear-all.svg?sanitize=true' />.
+
+
+After select the Metadata Types to repair, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show a summary of the selected objects (If you want to review before repair). From the Summary view, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to see the option to choose to **Compress** all affected XML Files if you select **Repair**, or to see the errors on the problems panel if you chosse **Check Errors**.
+
+When you run the command, Aura Helper will show to you two options to handle dependencies:
+
+![Repair Dependencies Options](https://i.imgur.com/mwlIIPz.png)
+
+>---
+> - **Repair**: With this option, Aura Helper will be analize all files from the selected Metadata Types, and will try to repair automatically all files. 
+>---
+> - **Check Errors**: This option is to check if has dependencies errors on your project and will show to you on the problems panel and highlight the files and lines with errors.
+>---
 
 </br>
 
 # [**AuraHelper: Ignore Metadata from Project**](#aurahelper-ignore-metadata-from-project)
 
+Like other tools, the [**Ignore Metadata Tool**](#aurahelper-ignore-metadata-from-project) will be useful when working with GIT, or to maintenance your project integrity.
+
+> Like the .gitignore or .forceignore files, Aura Helper has own `.ahignore.json` file to ignore the Metadata Types from the project (the ignore file can be used in other tools like package generator). To understand the ignore file format, see [Ignore File](Ignore-File) page.
+
+To ignore Metadata Types and elements from the project, you need to create at least one `.ahignore.json` to use it, but does not required has in your projecr root folder because you can select any ignore file (with any name, only need has the correct format). With your `.ahignore.json` file created, run [**AuraHelper: Ignore Metadata from Project**](#aurahelper-ignore-metadata-from-project) to ignore metadata Types. To use the **Project Ignore File** the project must has a file named `.ahignore.json` into the root project folder (like .gitignore).
+
+Aura Helper will show to you all Metadata Types on the ignore file, to choose if ignore all or want to ignore only some Metadata Types. After select Metadata Types, press `OK` to show **Compress** option to compress all affected files.
+
 ![Ignore Metadata Example](https://media.giphy.com/media/NzPMUlwOvC5g4pmFpm/giphy.gif)
 
-</br>
+The [**Ignore Metadata Tool**](#aurahelper-ignore-metadata-from-project) not only can ignore Metadata Type files like CustomObject, CustomFields, ValidationRules, Layouts... also can ignore Metadata Types into other files like some Custom Labels from CustomLabels file, or WorkflowRules, WorkflowAlerts... from Workflow file.
 
-
-# [**AuraHelper: Edit Apex Comment Template**](#aurahelper-edit-apex-comment-template)
-
-</br>
-
-
-# [**AuraHelper: Edit Aura Documentation Template**](#aurahelper-edit-aura-documentation-template)
-
-</br>
-
-
-# [**AuraHelper: Create Project Documentation**](#aurahelper-create-project-documentation)
-
-</br>
-
-# [**AuraHelper: Generate Aura Documentation**](#aurahelper-generate-aura-documentation)
-
-</br>
-
-# [**AuraHelper: Add Method Block to Aura Documentation**](#aurahelper-add-method-block-to-aura-documentation)
+> Ignore Metadata from project means delete the Metadata Types files or modify files to remove Metadata Types (like labels)
 
 </br>
 
 # [**AuraHelper: New Aura File**](#aurahelper-new-aura-file)
 
+Aura Helper can create any file from Aura Components easy with only one command. To create Aura files, press `Right Click` on any Aura Component folder and select [**AuraHelper: New Aura File**](#aurahelper-new-aura-file) option. Aura Helper will analize the Aura Component Bundle files and show only the not exists files to create.
+
 ![Create Aura File Example](https://media.giphy.com/media/WvksOzFyIQKdIY3TRb/giphy.gif)
+
+</br>
+
+# [**AuraHelper: Edit Aura Documentation Template**](#aurahelper-edit-aura-documentation-template)
+
+Aura Helper has to many tools to help to developers to documenting any project easy. One of these tools is the the **Aura Documentation Template** to define an Aura Documentation file template to create Aura Documentation with a simple command.
+
+To edit the Aura Documentation Template, run the command [**AuraHelper: Edit Aura Documentation Template**](#aurahelper-edit-aura-documentation-template) and Aura Helper will open the template file into the editor, to allow the user to create and edit the Aura Template.
+
+![Aura Documentation Example 1](https://i.imgur.com/IPwVJHy.gif)
+
+The **Aura Template Documentation** to create documentation automatically has the next format and the template content lines bust be `HTML` or `Aura` languages and can be use reserved keywords to replace data:
+
+    {
+        "documentBody": [       // Represent main template lines
+            "Line 1 Content",
+            "Line 2 Content",
+            "Line 3 Content",
+            "...",
+            "Line N Content"
+        ],
+        "methodBody": [         // Method body template lines
+            "Line 1 Content",
+            "Line 2 Content",
+            "Line 3 Content",
+            "...",
+            "Line N Content"
+        ],
+        "paramBody": [          // Method param body template lines
+            "Line 1 Content",
+            "Line 2 Content",
+            "Line 3 Content",
+            "...",
+            "Line N Content"
+        ],
+        "returnBody": [         // Method return body template lines
+            "Line 1 Content",
+            "Line 2 Content",
+            "Line 3 Content",
+            "...",
+            "Line N Content"
+        ]
+    }
+
+To customize the template, Aura Helper has to many keywods to replace it to the respective data:
+
+>---
+>   - **Description Body Tags**: To use into the Description Body template, Aura Helper implements the next tags (Other tags does not take effect in this section):
+>       - `{!controllerMethods}` - Use this tag to replace it to the controller method generated body based on `methodBody` template.
+>       - `{!helperMethods}` - Use this tag to replace it to the helper methods generated body based on `methodBody` template.
+>---
+>   - **Method Body Tags**: To use into the Method Body template, Aura Helper implements the next tags (Other tags does not take effect in this section):
+>       - `{!method.description}`: Tag to replace it to the method description. Aura Helper can get the method description from JavaScript comments.
+>       - `{!method.auraSignature}`: Tag to replace it to the method Aura signature.
+>       - `{!method.signature}`: Tag to replace it to the standard method signature.
+>       - `{!method.name}`: Tag to replace it to the method name.
+>       - `{!method.params}`: Tag to replace it to the method params generated body based on `paramBody` template.
+>       - `{!method.return}`: Tag to replace it to the method params generated body based on `returnBody` template.
+>---
+>   - **Param Body Tags**: To use into the Params Body template, Aura Helper implements the next tags (Other tags does not take effect in this section):
+>       - `{!param.description}`: Tag to replace it to the param description. Aura Helper can get the params description from JavaScript comments.
+>       - `{!param.name}`: Tag to replace it to the method param name.
+>       - `{!param.type}`: Tag to replace it to the method param datatype
+>---
+>   - **Return Body Tags**: To use into the Return Body template, Aura Helper implements the next tags (Other tags does not take effect in this section):
+>       - `{!return.description}`: Tag to replace it to the return description. Aura Helper can get the return description from JavaScript comments.
+>       - `{!return.type}`: Tag to replace it to the method return datatype
+>---
+
+</br>
+
+### **Aura Documentation Example**
+
+    {
+        "documentBody": [
+            "<aura:documentation>",
+            "\t<aura:description>",
+            "\t\t<h6><b>Short description</b> of the component</h6>",
+            "\t\t<p>",
+            "\t\t\tHelper methods:",
+            "\t\t\t<ul>",
+            "\t\t\t\t{!helperMethods}",
+            "\t\t\t</ul>",
+            "\t\t</p>\n",
+            "\t</aura:description>",
+            "\t<aura:example name=\"ExampleName\" ref=\"ExampleComponent\" label=\"ExampleLabel\">",
+            "\t\t",
+            "\t</aura:example>",
+            "</aura:documentation>"
+        ],
+        "methodBody": [
+            "<li>",
+            "\t<b>{!method.signature}: </b> {!method.description}",
+            "\t<ul>",
+            "\t\t{!method.params}",
+            "\t<ul>",
+            "\t\t{!method.return}",
+            "\t</ul>",
+            "</li>"
+        ],
+        "paramBody": [
+            "<li><i>{!param.name}<i> ({!param.type}): {!param.description}</li>"
+        ],
+        "returnBody": [
+            "<li><i>{!return.type}<i> {!return.description}</li>"
+        ]
+    }
+
+</br>
+
+# [**AuraHelper: Generate Aura Documentation**](#aurahelper-generate-aura-documentation)
+
+To make easy the **project documentation task**, Aura Helper has the command [**AuraHelper: Generate Aura Documentation**](#aurahelper-generate-aura-documentation) to create the Aura Documentation file from Aura Components easy based on **used defined template** to addapt the documentation to the project style.
+
+To create the Aura Documentation you can open the Aura Documentation from the Aura Component and run the command [**AuraHelper: Generate Aura Documentation**](#aurahelper-generate-aura-documentation) or can press `right click` on Aura Component file an choose the option [**AuraHelper: Generate Aura Documentation**](#aurahelper-generate-aura-documentation).
+
+![Aura Documentation Example 2](https://i.imgur.com/SHmaVYH.gif)
+
+When you run the command [**AuraHelper: New Aura File**](#aurahelper-new-aura-file), Aura Helper will created the Aura Documentation file with the documentation content based on the template.
+
+To make this **task faster**, you can write comments on JavaScript function with the **JavaScript standard comment** style and Aura Helper extract the information from the comments to include automatically into the Aura Documentation.
+
+</br>
+
+
+# [**AuraHelper: Add Method Block to Aura Documentation**](#aurahelper-add-method-block-to-aura-documentation)
+
+To update Aura Documentation easy when add new methods, you can add new Method documentation blocks to Aura Component easy and faster. Only need to go to the line to add the new method block, and run the command [**AuraHelper: Add Method Block to Aura Documentation**](#aurahelper-add-method-block-to-aura-documentation). Aura Helper will show the controller and helper file to choose (if exists). When choose the file, Aura Helper show the available methods on the file to choose the method to put it on Documentation file.
+
+![Add Method Block to Aura Doc Example](https://media.giphy.com/media/hR6v5bkIOESWw8SAR2/giphy.gif)
+
+</br>
+
+# [**AuraHelper: Edit Apex Comment Template**](#aurahelper-edit-apex-comment-template)
+
+Aura Helper implements the **most complete comment system** for Apex Code to documenting the code and write comments with customized styles. (Aura Helper also understand the JavaDoc standard comments). You can define your own comment template to create comments automatically with the template style.
+
+You can create your own customized tags and can choose different [datasources](#comment-datasources) to the tags to replace it automatically on comments and project documentation. To Create or update your comment template, run the command [**AuraHelper: Edit Apex Comment Template**](#aurahelper-edit-apex-comment-template) and Aura Helper open the template on editor to modify.
+
+![Edit Apex Comment Template Example](https://media.giphy.com/media/W6Xjw28kzGb8psOXj5/giphy.gif)
+
+The Apex comment template is a JSON object with different section to define the tag symbol, the section to your custotm tags and the section to define the templates:
+
+### JSON Body
+
+Main JSON body schema:
+
+>---
+>| Key | Datatype | Description |
+>| :--- | :---: | :---: | 
+>| **tagSymbol** | `String` | Represent the general tag symbol to use in all tags |
+>| [**tags**](#tags-object) | `Object` | Tag section. In this section you can definne your custom comment tags |
+>| [**comments**](#comments-object) | `Object` | Comment templates section. In this section you can define the comments template for classes, methods, constructors... and the available tags to every comment |
+>---
+
+### [**Tags Object**](#tags-object)
+
+Represent the custom tags collection. Every key must be the name of the tag.
+
+>---
+>| Key | Datatype | Description | 
+>| :--- | :---: | :---: | 
+>| [**tagName**](#tag-object) | `Object` | Represent every custom tag created by the user. The value must be the name of the tag. For example: `author` to create a tag name *author* |
+>---
+
+### [**Tag Object**](#tag-object)
+
+Represent every custom tag created for comments.
+
+>---
+>| Key | Datatype | Description | 
+>| :--- | :---: | :---: | 
+>| **equalsTo** | `String` | If you create two or more tags that are equals to other tag (synonyns). Put the name of the main tag here. `Not Required` |
+>| **symbol** | `String` | You can define your custom symbols for each tag. `Not Required`, if not defined, get the general tagSymbol |
+>| [**keywords**](#keyword-object) | `Array<Object>` | The tags can have keywords to put or replace it to the selected datasource data. `Required` except if *equalsTo* has value  |
+>| **template** | `String` | Every tag has a template to replace it into the comments. Define the template in this field. `Required` except if *equalsTo* has value |
+>| **multiple** | `Boolean` | True if the tag can has multiple occurences in the same comment, like method params, author tags..., false in otherwise. `Required` except if *equalsTo* has value |
+>| **anywhere** | `Boolean` | False if the tag must be start into new line (like params, author...). True if the tag can be writed everywhere in the comment. `Required` except if *equalsTo* has value |
+>| [**source**](#comment-datasources) | `String` | The Datasource group to the tag. You has several datasources to replace each tag and keywords with the selected data. `Required` except if *equalsTo* has value |
+>---
+
+### [**Keyword Object**](#keyword-object)
+
+Represent every keyword to define to each tag.
+
+>---
+>| Key | Datatype | Description | 
+>| :--- | :---: | :---: | 
+>| **name** | `String` | The name of the keyword to put into the tag template and put or replace with data source into the apex comment. `Required` |
+>| [**source**](#comment-datasources) | `String` | Keyword Datasource. The selected datasource must be contained into the selected datasource tag group. For example, **params** datasource group contains *name*, *type* and *input* as datasource. If you select **params** source group as datasource to the tag, only can select *name*, *type* and *input* as datasource for every tag keyword. `Not Required` |
+>| **message** | `Array<Object>` | The message to put into the tag when replace it on the comments if you select input datasource or the selected datasource has no data. If message is not defined, the keyword name will be used with the same purpose. `Not Required`  |
+>---
+
+### [**Comments Object**](#comments-object)
+
+Represet each Apex Node comment template and the available tags to use on each node.
+
+>---
+>| Key | Datatype | Description | 
+>| :--- | :---: | :---: | 
+>| [**nodeName**](#comment-object) | `Object` | Represent each Apex Node to define its custom comment template. Each element key must be the Apex Node name. The available nodes are: *class*, *interface*, *`enum`*, *`method`*, *`constructor`*, *`variable`*, *`property`*, *`static_constructor`* and *`initializer`*. At least, you must define *class*, *method* and *variable* templates. The rest of nodes will be use the Required templates if not has its own template. For example, if you not defined *constructor* template, the *method* template will be used insted. *interface* and *enum* will use *class* template if not has own. The same with *static_constructor*, *initializer* and *constructor* that use *method* template if not has own. *property* will be use *variable* node if not has its own. |
+>---
+
+### [**Comment Object**](#comment-object)
+
+Represent every Apex Node comment template lines and available tags for each node
+
+>---
+>| Key | Datatype | Description | 
+>| :--- | :---: | :---: | 
+>| **tags** | `Array<String>` | String array with the available tags names to the Apex Node |
+>| **template** | `Array<String>` | String array with every template line to create the comments. In addition to the keywords defined in each tag, you can out into the templates a master keyword `{!description}` to use to put the method, class, enum... description |
+>---
+
+### [**Comment Datasources**](#comment-datasources)
+Aura Helper has several datasources to the comments to create the best apex comment system and adapt comments better to every project styles and requirement. 
+
+#### **GIT Datasource Group**
+
+>---
+>| Datasource | Description | Group | 
+>| :--- | :---: | :---: | 
+>| **user.name** | Git User name defined into GIT config file | `git`
+>| **user.email** | Git User email defined into GIT config file |  `git` |
+>| **author.name** | Git Author name defined into GIT config file |  `git` |
+>| **author.email** | Git Author email defined into GIT config file |  `git` |
+>| **committer.name** | Git Commiter name defined into GIT config file |  `git` |
+>| **committer.email** | Git Commiter email defined into GIT config file |  `git` |
+>| **branch** | Git Commiter name defined into GIT config file |  `git` |
+>| **input** | Special source name to allow the user to write data on the keyword position |  `git` |
+>---
+
+#### **Salesforce Datasource Group**
+>---
+>| Datasource | Description | Group | 
+>| :--- | :---: | :---: | 
+>| **username** | Salesforce Auth Org Username |  `salesforce` |
+>| **alias** | Salesforce Auth Org Alias |  `salesforce` |
+>| **instance** | Auth Org Instance URL |  `salesforce` |
+>| **input** | Special source name to allow the user to write data on the keyword position |  `salesforce` |
+>---
+
+#### **User Datasource Group**
+>---
+>| Datasource | Description | Group | 
+>| :--- | :---: | :---: | 
+>| **input** | Allow to the user to write data |  `user` |
+>---
+
+#### **Path Datasource Group**
+
+>---
+>| Datasource | Description | Group | 
+>| :--- | :---: | :---: | 
+>| **file** | File absolute path |  `path` |
+>| **folder** | File directory absolute path |  `path` |
+>| **root** | Project Root absolute path |  `path` |
+>| **input** | Special source name to allow the user to write data on the keyword position |  `path` |
+>---
+
+#### **Parent Datasource Group**
+
+>---
+>| Datasource | Description | Group | 
+>| :--- | :---: | :---: | 
+>| **file** | Parent Class or Interface file absolute path |  `parent` |
+>| **folder** | Parent Class or Interface file directory absolute path |  `parent` |
+>| **input** | Special source name to allow the user to write data on the keyword position |  `parent` |
+>---
+
+#### **Variable Datasource Group**
+
+This datasource is only available to use on variable or property comment templates, in otherwise does not take effect and not will be replaced.
+
+>---
+>| Datasource | Description | Group | 
+>| :--- | :---: | :---: | 
+>| **name** | Variable or Property name |  `variable` |
+>| **type** | Variable or Property datatype |  `variable` |
+>| **input** | Special source name to allow the user to write data on the keyword position |  `variable` |
+>---
+
+#### **Return Datasource Group**
+
+This datasource is only available to use on method comment template, in otherwise does not take effect and not will be replaced.
+
+>---
+>| Datasource | Description | Group | 
+>| :--- | :---: | :---: | 
+>| **type** | Method return datatype |  `return` |
+>| **input** | Special source name to allow the user to write data on the keyword position |  `return` |
+>---
+
+#### **Return Datasource Group**
+
+This datasource is only available to use on method and constructor comment templates, in otherwise does not take effect and not will be replaced.
+
+>---
+>| Datasource | Description | Group | 
+>| :--- | :---: | :---: | 
+>| **name** | Method or Constructor parameter name |  `params` |
+>| **type** | Method or Constructor parameter datatype |  `params` |
+>| **input** | Special source name to allow the user to write data on the keyword position |  `params` |
+>---
+
+### **Base JSON Template**
+
+    {
+        "tagSymbol": "",    
+        "tags": {                           // Tags Object
+            "tagName": {                    // Tag Object
+                "equalsTo": "", 
+                "symbol": "",
+                "keywords": [               // Keywords Array
+                    {                       // Keyword Object
+                        "name": "",
+                        "source" "",
+                        "description": ""
+                    }
+                ],
+                "template": "",
+                "multiple": boolValue,
+                "anywhere": boolValue,
+                "source": ""
+            },
+        },
+        "comments": {                       // Comments Object
+            "class": {                      // Comment Object
+                "tags": [],                 // Available tag names
+                "template": []              // Template lines
+            },
+            "interface": {
+                "tags": [],
+                "template": []
+            },
+            "enum": {
+                "tags": [],
+                "template": []
+            },
+            "method": {
+                "tags": [],
+                "template": []
+            },
+            "constructor": {
+                "tags": [],
+                "template": []
+            },
+            "variable": {
+                "tags": [],
+                "template": []
+            },
+            "property": {
+                "tags": [],
+                "template": []
+            }
+        }
+    }
+
+### **Defined Template Example**
+
+    {
+        "tagSymbol": "@",    
+        "tags": {       // Tags Object
+            "author": {     // Define an author tag
+                "equalsTo": "", 
+                "symbol": "",
+                "keywords": [
+                    {
+                        "name": "name",     // Keyword name
+                        "source": "username",   // username datasource from Salesforece group
+                        "message": "Put the Author name"    // Message if has no data into datasource
+                    }
+                ],
+                "template": "{!name}",  // Template to replace. (name will be replace with salesforce username or keyword name message)
+                "multiple": true,
+                "anywhere": false, 
+                "source": "salesforce"      // User Salesforce datasource group
+            },
+            "param": {  // Define a param tag
+                "equalsTo": "",
+                "symbol": "",
+                "keywords": [
+                    {
+                        "name": "name",     // Keyword name
+                        "source": "name",   // method param name datasource
+                        "message": "Parameter name"     // Message if has no data into datasource
+                    },
+                    {
+                        "name": "type",     // Keyword name
+                        "source": "type",   // method param datatype datasource
+                        "message": "Parameter datatype"     // Message if has no data into datasource
+                    },
+                    {
+                        "name": "description",      // Keyword name
+                        "source": "input",          // method param description datasource
+                        "message": "Write the parameter description"    // Message if has no data into datasource
+                    }
+                ],
+                "template": "{!name} ({!type}): {!description}",    // Template to replace. (name will be replace with param name, type with datatype and and description with the keyword message and allow the user to write data)
+                "multiple": true,
+                "anywhere": false,
+                "source": "params"      // Params datasource group
+            },
+            "params": {     // Define a params tag
+                "equalsTo": "param"    // equals to param tag (synonym)
+            },
+            "version": {    // Define a version tag
+                "equalsTo": "",
+                "symbol": "",
+                "keywords": [
+                    {
+                        "name": "value",
+                        "source": "input",
+                        "message": "Version number"
+                    }
+                ],
+                "template": "{!version}",
+                "multiple": true,
+                "anywhere": false,
+                "source": "user"
+            },
+            "return": {     // Define a return tag
+                "equalsTo": "",
+                "symbol": "",
+                "keywords": [
+                    {
+                        "name": "type",
+                        "source": "type",
+                        "message": "Return datatype"
+                    },
+                    {
+                        "name": "description",
+                        "source": "input",
+                        "message": "Write the return description"
+                    }
+                ],
+                "template": "{!type}: {!description}",
+                "multiple": false,
+                "anywhere": false,
+                "source": "return"
+            },
+            ...
+            ...
+            ...
+            ...
+            // Define all tags that you need
+        },
+        "comments": {           // Comments Object
+            "class": {          // Class comment Object
+                "tags": [       // Available tag names
+                   "author",
+                   "version",
+                   // add all available tags for class node
+                ],                 
+                "template": [   // Template lines
+                    "/**",
+                    " * {!description}",    // all comments has master {!description} keyword to replace it to the class, method or other node description
+                    " *",
+                    " * {!tag.author}",
+                    " * {!tag.version}",
+                    " */"
+                ]              
+            },
+            "method": {      // Method comment Object
+                "tags": [    // Available tag names
+                    "author",
+                    "version",
+                    "param",
+                    "params",
+                    "return"
+                ],
+                "template": [   // Template lines
+                    "/**",
+                    " * {!description}",
+                    " *",
+                    " * {!tag.param}",
+                    " *",
+                    " * {!tag.return}",
+                    " */"
+                ]
+            },
+            "variable": {   // Variable comment Object
+                "tags": [   // Available tag names
+                    "author",
+                    "param",
+                    "params",
+                ],
+                "template": [   // Template lines
+                    "/**",
+                    " * {!description}",
+                    " *",
+                    " */"
+                ]
+            }
+        }
+    }
+
+
+</br>
+
+# [**AuraHelper: Create Project Documentation**](#aurahelper-create-project-documentation)
+
+Aura Helper can create a navigable HTML Documentation from the entire Apex Code quickly with one command. Run [**AuraHelper: Create Project Documentation**](#aurahelper-create-project-documentation) command to create it.
+
+Aura Helper will be use the defined template to extract data from the comments to add to documentation. If any comment does not match with the template, generated documentation will be contains errors with some description and data.
+
+![Project Documentation Example 1](https://media.giphy.com/media/ZPkuuGwjxV6lvgxwFV/giphy.gif) 
+
+Aura Helper can detect all Apex Class types to organize documentation by all classes and classes by type, like test classes, scheduled, REST classes. Also has links on datatypes to redirect to the apex classes or salesforce system classes documentation.
+
+![Project Documentation Example 2](https://media.giphy.com/media/rkdlNh46enuSfbR7VV/giphy.gif)
 
 </br>
 
 # [**AuraHelper: Add JavaScript Aura function**](#aurahelper-add-javascript-aura-function)
 
+To create Aura function with N parameters quickly, Aura Helper has the command  [**AuraHelper: Add JavaScript Aura function**](#aurahelper-add-javascript-aura-function). When run this command, Aura Helper show an input box to select the parameters number to craete the function.
+
 </br>
 
 # [**AuraHelper: Refresh All SObjects Definitions**](#aurahelper-refresh-all-sobjects-definitions)
+
+To provide the **best Intellisense sugestion for SObjects** (including Query Intellisense or Hover information about other intellisense options) you must refresh the Aura Helper SObjects Definition at least once. To refresh the SObject Definitions run the command [**AuraHelper: Refresh All SObjects Definitions**](#aurahelper-refresh-all-sobjects-definitions).
+
+![Refresh All SObject Definitions](https://media.giphy.com/media/TBKab80LCRpyxdVWwv/giphy.gif)
+
+To make easy this task, Aura Helper has the setting **Aurahelper > Metadata > Referesh SObject Definitions On Start** to refresh the not existing object definitions when start VSCode to maintance updated the SObject Definitions. If you has SObjects folder into your local folder, Aura Helper will get the data from these objects and not will refresh it on start. But when execute the command, Aura Helper will be refresh all SObjects Definitions from the Auth Org.
+
+> Refresh All SObjects Definitions will download all Custom and Standard SObjects, but not History, Apex Classes or other Configuration or Queriable objects. If you need to refresh other SObjects Definition that Custom or Standard, run [**AuraHelper: Refresh SObject Definition**](#aurahelper-refresh-sobject-definition) command to select the SObject to refresh.
+
+Aura Helper is optimized to multi core CPUs, that is, more CPU cores, more speed to refresh or downloads SObjects or Metadata from Salesforce. (The Internet connection speed is important too)
 
 </br>
 
 # [**AuraHelper: Refresh SObject Definition**](#aurahelper-refresh-sobject-definition)
 
+If you want to refresh only one SObject Definition, Custom or Standard or need to refresh other SObjects definitions like configuration objects, history objects, apex classes or other Queriable objects, run the command [**AuraHelper: Refresh SObject Definition**](#aurahelper-refresh-sobject-definition) and choose the SObject to refresh.
+
+![Refresh All SObject Definitions](https://media.giphy.com/media/DEmKn7YyIJZd33lqVO/giphy.gif)
+
 </br>
 
 # [**AuraHelper: Clear Problems Panel**](#aurahelper-clear-problems-panel)
+
+To clear the problems panel when Check Dependencies errors, run the command [**AuraHelper: Clear Problems Panel**](#aurahelper-clear-problems-panel) to delete all Aura Helper dependencies error from the panel.
 
 </br>

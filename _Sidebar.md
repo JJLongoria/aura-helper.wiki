@@ -22,6 +22,8 @@
 
 [**SNIPPETS**](Snippets)
 
+[**IGNORE FILE**](Ignore-File)
+
 [**AURA HELPER CLI**](Aura-Helper-CLI)
 
 [**AURA HELPER FRAMEWORK**](Aura-Helper-Framework)
