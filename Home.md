@@ -1,7 +1,7 @@
 # [**Aura Helper Home**](#home)
 
-### **CAUTION**
-Documentation under construction, Probably some information is missing but not for too much time. Its to many documentation and I only one person to make all and Aura Helper its too big. Sorry for the inconveniences.
+> ### **CAUTION**
+> Documentation under construction, Probably some information is missing but not for too much time. Its to many documentation and I only one person to make all and Aura Helper its too big. Sorry for the inconveniences.
 
 
 **Welcome to Aura Helper wiki**!. This is the Aura Helper's official documentation site and where you can find all about the extension. 
