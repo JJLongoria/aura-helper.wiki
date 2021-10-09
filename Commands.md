@@ -90,7 +90,7 @@ Aura Helper has to many commands to execute several operations to make your work
 
 - [**AuraHelper: Clear Problems Panel**](#aurahelper-clear-problems-panel)
 
-    Command to create the Output Panel view with the Repair Dependencies erros when select only check errors.
+    Command to clear the Problems Panel view with the Repair Dependencies erros when select only check errors.
 
 ---
 
