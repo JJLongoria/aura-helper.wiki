@@ -339,6 +339,8 @@ With The [**Metadata Comparator Tool**](#aurahelper-metadata-comparator) you can
 
 To **select all** Meteadata Types press `Select All` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/checklist.svg?sanitize=true' />. If you want to **clear selection** to unselect all elements, press `Clear Selection` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/clear-all.svg?sanitize=true' />. Also you can delete the selected data from the Org with the button `Delete` <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/dark/trash.svg?sanitize=true' />
 
+If you to retrieve the data to your local project, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to show a summary of the selected objects (If you want to review before retrieve). From the Summary view, press `Accept` button <img width='16px' src='https://raw.githubusercontent.com/microsoft/vscode-icons/master/icons/light/pass.svg?sanitize=true'/> to see the option to **Retrieve** the selected Metadata Types to your local project. *Only can retrieve metadata when compare Local and Org.*
+
 The [**Metadata Comparator Tool**](#aurahelper-metadata-comparator) has two options two compare Metadata Types:
 
 ![Metadata Comparator Options](https://i.imgur.com/HyNszSe.png)
