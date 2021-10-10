@@ -10,7 +10,7 @@
 
 [**OUTLINE VIEW**](Outline-View)
 
-[**SALESFORCE PERMISSIONS**](Permissions)
+[**SALESFORCE PERMISSIONS**](Salesforce-Permissions)
 
 [**METADATA TOOLS**](Metadata)
 

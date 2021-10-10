@@ -37,7 +37,7 @@ Aura Helper is the [**most complete extension**](#home) to work with salesforce.
 
     Learn more about the Outline View to see the file's structure and ow to work with it.
 
-- [**SALESFORCE PERMISSIONS**](Permissions)
+- [**SALESFORCE PERMISSIONS**](Salesforce-Permissions)
 
     Documentatio with all Aura Helper permissions management tools and how to use it to be more productive.
 
