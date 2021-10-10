@@ -1,7 +1,9 @@
 # [**Aura Helper Outline View**](#outline)
 Aura Helper implements its own **languages analizers** for [*Apex*](#apex-code-intellisense), [*Aura*](#aura-components-intellisense) and [*Javascript*](#aura-javascript-intellisense) and know the XML Definitions of all XML Files from all Salesforce API Versions and can parse and work with any XML File. 
 
-Using its own languages analizers, Aura Helper can show the file structure on the VSCode **Outline Panel** of to many project files. The Outline view support [Apex Code](#apex-code-outline), [Aura Components](#aura-components-outline) (Components, Events and Applications), [Aura Javascript](#aura-javascript-outline) files and [All XML Metadata](#metadata-xml-files) files like Profiles, Custom Objects or any other XML File.
+Using its own languages analizers, Aura Helper can show the file structure on the VSCode **Outline Panel** of to many project files. The Outline view support [Apex Code](#apex-code-outline), [Aura Components](#aura-components-outline) (Components, Events and Applications), [Aura Javascript](#aura-javascript-outline) files and [All XML Metadata](#metadata-xml-files) files like Profiles, Custom Objects or any other XML File. You can click on any node to go to it on the file.
+
+With the Document Symbol provider by Aura Helper, including the outline panel, you can press `Ctrl + shit + O` to open the Symbol input to find and go to any symbol on any supported file.
 
 ## [**Apex Code Outline**](#apex-code-outline)
 
