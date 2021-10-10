@@ -45,7 +45,7 @@ All Aura Helper features can be grouped in IntelliSense, Code Format, Metadata f
 Aura Helper implements the best [**IntelliSense**](#intellisense) system for Salesforce development. Aura Helper support and provide [**IntelliSense**](#intellisense) to [**Apex Code**](#aura-code-intellisense) (Classes and Triggers), [**Aura Components**](#aura-components-intellisense) (Componetns, Apps and Events) and [**Aura JavaScript**](#aura-javascript-intellisense) files (Controller.js and Helper.js). Like all IntelliSense options, press `Ctrl + Space` to show all code suggestions.
 
 
-## [**Apex Code IntelliSense**](#aura-code-intellisense)
+## [**Apex Code IntelliSense**](#apex-code-intellisense)
 
 Aura Helper can provide to many IntelliSense options to support Apex Coding. Like Salesforce with Apex code, **Apex IntelliSense ignore letter case** to show recomendations. For example, Label. or label. or LaBeL. will be the same and provide the same result.
 
@@ -63,7 +63,7 @@ Aura Helper can provide to many IntelliSense options to support Apex Coding. Lik
 </details>
 
 >---
-> - List all available **classes**, **Enums**, **Interfaces**..., including **Apex Namespaces** and **System classes** with descriptions, documentation links and to much more info. Only need to press `Ctrl + Space`
+> - List all available **Classes**, **Enums**, **Interfaces**..., including **Apex Namespaces** and **System classes** with descriptions, documentation links and to much more info. Only need to press `Ctrl + Space`
 >---
 >  - List all available **methods**, **class fields** and all **class members** from the active class. Only need to press `Ctrl + Space`
 >---
