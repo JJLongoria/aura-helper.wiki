@@ -49,7 +49,7 @@ Aura Helper is the [**most complete extension**](#home) to work with salesforce.
 
     Working with GIT and Aura Helper is really easy. Learn more about it in this section.
 
-- [**DOCUMENTING PROJECT**](Documentation)
+- [**DOCUMENTING PROJECT**](Documenting-Project)
 
     Create documentation is bored, all we know, and Aura Helper can help to you to make this task better and faster.
 

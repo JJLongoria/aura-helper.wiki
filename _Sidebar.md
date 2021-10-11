@@ -16,7 +16,7 @@
 
 [**WORKING WITH GIT**](Working-With-Git)
 
-[**DOCUMENTING PROJECT**](Documentation)
+[**DOCUMENTING PROJECT**](Documenting-Project)
 
 [**SETTINGS**](Settings)
 
