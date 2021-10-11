@@ -116,6 +116,9 @@ To change the XML format for only one Metadata XML file, you can run the command
 
 ![Compress XML Example](https://media.giphy.com/media/TtqJNltAKvDzMBxzw9/giphy.gif)
 
+Aura Helper always grant the same order into the XML files to make easy detect git changes and reduce conflicts. You can customize the order from Aura Helper Preferences with `**Aurahelper › Metadata > Xml Sort Order**` setting
+
+
 </br>
 
 # [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files)
@@ -123,6 +126,8 @@ To change the XML format for only one Metadata XML file, you can run the command
 To change the XML format to all Project XML Metadata Files you can run the command [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files). If you want to compress all XML Files from any folder (and subfolders) you can press `right click` on the folder in File Explorer and select the option [**AuraHelper: Compress ALL XML Files**](#aurahelper-compress-all-xml-files)
 
 ![Compress ALL XML Example](https://media.giphy.com/media/OOPawclNQynOjfl6li/giphy.gif)
+
+Aura Helper always grant the same order into the XML files to make easy detect git changes and reduce conflicts. You can customize the order from Aura Helper Preferences with `**Aurahelper › Metadata > Xml Sort Order**` setting
 
 </br>
 

@@ -14,7 +14,7 @@
 
 [**METADATA TOOLS**](Metadata)
 
-[**WORKING WITH GIT**](Git)
+[**WORKING WITH GIT**](Working-With-Git)
 
 [**DOCUMENTING PROJECT**](Documentation)
 

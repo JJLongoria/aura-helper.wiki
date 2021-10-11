@@ -41,7 +41,7 @@ Aura Helper is the [**most complete extension**](#home) to work with salesforce.
 
     Documentatio with all Aura Helper permissions management tools and how to use it to be more productive.
 
-- [**WORKING WITH GIT**](Git)
+- [**WORKING WITH GIT**](Working-With-Git)
 
     Working with GIT and Aura Helper is really easy. Learn more about it in this section.
 
