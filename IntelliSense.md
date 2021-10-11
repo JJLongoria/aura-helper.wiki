@@ -102,8 +102,6 @@ To work with Aura components (Components, Apps and Events), Aura Helper provide 
 > ![Aura IntelliSense Example 5](https://media.giphy.com/media/tuTAHGI5IxlDxxOlpC/giphy.gif)
 >---
 
-<br/>
-
 ## [**Aura JavaScript IntelliSense**](#aura-javascript-intellisense)
 Aura Helper also implements IntelliSense to JavaSript Aura Files to provide a complete Aura IntelliSense system.
 

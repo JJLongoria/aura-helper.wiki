@@ -41,6 +41,10 @@ Aura Helper is the [**most complete extension**](#home) to work with salesforce.
 
     Documentatio with all Aura Helper permissions management tools and how to use it to be more productive.
 
+- [**METADATA TOOLS**](Metadata-Tools)
+
+    Aura Helper implements to many tools to work with Metadata files, including edit Metadata files from grapfic interface to avoid errors with the similar behaviour of Salesforce Inteface and the same validations and restrictions. Lear more about this tools in this section.
+
 - [**WORKING WITH GIT**](Working-With-Git)
 
     Working with GIT and Aura Helper is really easy. Learn more about it in this section.

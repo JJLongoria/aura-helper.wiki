@@ -32,6 +32,12 @@ To maintance all XML Files integrity and make identify changes for GIT and human
 
 Aura Helper always grant the same order into the XML files to make easy detect git changes and reduce conflicts. You can customize the order from Aura Helper Preferences with `**Aurahelper › Metadata > Xml Sort Order**` setting
 
+## [**Permissions and GIT**](#git-permissions)
+
+Working the **permission files and GIT** can be specially delicate depending on the characteristics of the project because retrieve Permission files can be dangerous because can retrieve more permissions than you need, or permissions from other features among other things.
+
+[**AuraHelper: Retrieve Special Types**](Commands#aurahelper-retrieve-special-types) command can be helpful to work with permissions but, the best tools from Aura Helper to work with permissions are [**AuraHelper: Permission Editor**](Salesforce-Permissions#aurahelper-permission-editor) to edit any permissions files directly from local and VSCode without errors or [**AuraHelper: Modify Permissions**](Salesforce-Permissions#aurahelper-modify-permissions) to edit the permissions from any Metadata Types in to many files. With these tools, not need to connect with Salesforce to edit permissions secure without errors.
+
 ## [**Deploy GIT Changes**](#deploy-git)
 
 The most important thing when working with git, is deploy only the git changes and features and no more. To make this task really easy, Aura Helper has the [**Package Generator Tool**](Commands#aurahelper-package-generator) to create Package and Destructive XML files from the differences of two branches, tags or commits.

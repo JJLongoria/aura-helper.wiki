@@ -12,7 +12,7 @@
 
 [**SALESFORCE PERMISSIONS**](Salesforce-Permissions)
 
-[**METADATA TOOLS**](Metadata)
+[**METADATA TOOLS**](Metadata-Tools)
 
 [**WORKING WITH GIT**](Working-With-Git)
 
