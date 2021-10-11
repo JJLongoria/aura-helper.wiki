@@ -384,7 +384,7 @@ The [**Metadata XML Outline**](Outline-View#metadata-xml-files) provide informat
 
 
 # [**Documentation**](#documentation)
-To Help to the users with the boring documentation tasks, Aura Helper provide helpfull tools to create documentation faster and with a few clicks.
+To Help to the users with the boring [**documentation**](#Documentating-Project) tasks, Aura Helper provide helpfull tools to create documentation faster and with a few clicks.
 
 ## [**Apex Comments**](#apex-comments)
 Aura Helper provide the **best Apex Comments** system because you can define your own comment template to create comments automatically based on the template. You can addapt the template to the preferred format to create the comments only with write `/**` and Aura Helper will be create the entire comment with the selected information based on the created template.
@@ -399,11 +399,11 @@ The [**Apex Comment Template System**](Commands#aurahelper-edit-apex-comment-tem
 
 ## [**Apex Documentation**](#apex-documentation)
 
-If you write all your **Apex Comments** following the [**defined template**](Commands#aurahelper-edit-apex-comment-template), Aura Helper can extract all  information from the comments and tags to create a Navigable HTML documentation with the Apex Classes data and the comment information. 
+If you write all your [**Apex Comments**](#apex-comments) following the [**defined template**](Commands#aurahelper-edit-apex-comment-template), Aura Helper can extract all  information from the comments and tags to create a Navigable HTML documentation with the Apex Classes data and the comment information. 
 
 The documentation will be generated with all classes, and will be grouped into Apex Classes, Test Classes, Interfaces, Enums, Scheduled Classes, Rest Classes, Batch Classes and Queueable Classes to a better organization.
 
-To create the Apex Documentation, only need to run the comment **AuraHelper: Create Project Documentation**.
+To create the Apex Documentation, only need to run the comment [**AuraHelper: Create Project Documentation**](Commands#aurahelper-create-project-documentation).
 
 |  |  |
 | :--- | :---: |

@@ -1,6 +1,6 @@
 # [**Ignore File**](#ignore-file)
 
-The ignore file is a JSON file used on ignore, create package or dependencies manager modules. On this file you can specify metadata types, objects and elements for ignore or delete from your local project, package files or ignore when check dependencies.
+The ignore file is a JSON file used by some commands. On this file you can specify metadata types, objects and elements for ignore or delete from your local project, package files or ignore when check or repair dependencies.
 
 The ignore file have the next structure
 
